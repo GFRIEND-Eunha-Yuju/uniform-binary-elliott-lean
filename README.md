@@ -1,8 +1,30 @@
-# A Lean proof of the uniform quantitative binary Elliott theorem
+# The Uniform Quantitative Binary Elliott Theorem
+
+<p align="center">
+  <strong>Taoyu Zhu</strong><sup>1,2</sup> &emsp; <strong>Zhengwang Luo</strong><sup>3</sup>
+</p>
+<p align="center">
+  <em>With thanks from both authors to</em><br>
+  Contributors from the Goldbach Open Conjecture Platform<br>
+  and the Zhihu AI4S Community<br>
+  <a href="https://www.goldbach.tech/">https://www.goldbach.tech/</a>
+</p>
+<p align="center">
+  <sup>1</sup> Biomedical Pioneering Innovation Center (BIOPIC), Peking University,<br>
+  Beijing 100871, China<br>
+  <sup>2</sup> Ourproof<br>
+  <sup>3</sup> Sichuan University
+</p>
+<p align="center">
+  Taoyu Zhu &ensp; <a href="mailto:2601110715@stu.pku.edu.cn">2601110715@stu.pku.edu.cn</a><br>
+  Zhengwang Luo &ensp; <a href="mailto:luozhengwang@stu.scu.edu.cn">luozhengwang@stu.scu.edu.cn</a>
+</p>
+
+[English paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Rebuild and kernel-check records](evidence/replication/)
 
 `ElliottAudit.binary_elliott_full` proves an ordinary, unweighted two-point estimate in arithmetic progressions. One choice of three absolute constants works for all scales, functions and residues. The theorem gives an unnormalized estimate for every positive modulus, a density-normalized estimate for growing moduli, and an all-scales estimate for each fixed shift and modulus.
 
-The analytic theorem is Theorem 1.1 of Anon. in the [pinned Elliott manuscript](https://github.com/Visio-Vanitas/all-scales-eps-elliott/blob/9c96d9e6c965f45ed619282d6a56b16301c3eaa8/paper/main.tex). This repository closes its analytic interfaces in Lean and gives the modulus tradeoff with the same witnesses. The definitions and final proof are in [Full.lean](lean/ElliottAudit/Full.lean). The expanded type and the axiom list appear in the [Lean log](evidence/ElliottAudit.Full.log).
+Zhengwang Luo proposed the analytic proof presented in the paper. An [earlier manuscript signed Anon.](https://github.com/Visio-Vanitas/all-scales-eps-elliott/blob/9c96d9e6c965f45ed619282d6a56b16301c3eaa8/paper/main.tex) gives the analytic argument and the three estimates of its Theorem 1.1. The present theorem makes the modulus–exponent tradeoff explicit and gives all estimates with the same absolute constants. Its full Lean proof includes the short exponential sum, prime distribution and graph moment estimates. The definitions and final proof are in [Full.lean](lean/ElliottAudit/Full.lean). The expanded type and the axiom list appear in the [Lean log](evidence/ElliottAudit.Full.log).
 
 ## Rebuild
 

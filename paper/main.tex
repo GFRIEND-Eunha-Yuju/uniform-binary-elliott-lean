@@ -1,0 +1,320 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,mathtools,booktabs}
+\usepackage[letterpaper,textwidth=6.05in,textheight=8.9in,centering,headheight=14pt,headsep=16pt,footskip=24pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The Uniform Quantitative Binary Elliott Theorem},pdfauthor={Taoyu Zhu and Zhengwang Luo},pdfsubject={Multiplicative functions and formal verification},pdfkeywords={Elliott theorem, multiplicative functions, arithmetic progressions, Lean}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\EulerMass}{\mathcal P}
+\newcommand{\eff}{\mathcal M}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\sectionref}[1]{Section~\ref{#1}}
+\DeclareMathOperator{\RePart}{Re}
+\setcounter{tocdepth}{1}
+% Keep the AMS running heads and typeset the front matter as one centered block.
+\newcommand{\affilmark}[1]{\textsuperscript{#1}\thinspace}
+\newcommand{\authoremail}[1]{\href{mailto:#1}{\texttt{#1}}}
+\makeatletter
+\renewcommand{\@settitle}{%
+  \begingroup\centering\fontfamily{ptm}\fontsize{20}{24}\selectfont
+  \@title\par\endgroup}
+\renewcommand{\@setauthors}{%
+  \begingroup\centering\fontfamily{ptm}\selectfont
+  \vspace{13pt}%
+  {\fontsize{14}{17}\selectfont\def\and{\hspace{2.2em}}\authors\par}
+  \vspace{8pt}%
+  {\small\itshape With thanks from both authors to\par}
+  {\fontsize{12}{15}\selectfont Contributors from the Goldbach Open Conjecture Platform\\
+    and the Zhihu AI4S Community\par}
+  {\small\url{https://www.goldbach.tech/}\par}
+  \vspace{8pt}%
+  {\fontsize{11.5}{14}\selectfont
+    \affilmark{1}Biomedical Pioneering Innovation Center (BIOPIC), Peking University,\\
+    Beijing 100871, China\par
+    \affilmark{2}Ourproof\par
+    \affilmark{3}Sichuan University\par}
+  \vspace{5pt}%
+  {\small Taoyu Zhu\enspace\authoremail{2601110715@stu.pku.edu.cn}\par
+    Zhengwang Luo\enspace\authoremail{luozhengwang@stu.scu.edu.cn}\par}
+  \vspace{9pt}%
+  {\fontsize{12}{15}\selectfont\@date\par}
+  \endgroup}
+% The publication date already appears above the abstract.
+\let\paper@adminfootnotes\@adminfootnotes
+\renewcommand{\@adminfootnotes}{\begingroup\let\@date\@empty\paper@adminfootnotes\endgroup}
+\let\@setaddresses\@empty
+\makeatother
+\begin{document}
+\title[The Uniform Quantitative Binary Elliott Theorem]{The Uniform Quantitative Binary Elliott Theorem}
+\author[Taoyu Zhu]{Taoyu Zhu\textsuperscript{1,2}}
+\author[Zhengwang Luo]{Zhengwang Luo\textsuperscript{3}}
+\date{11 December 2026}
+\begin{abstract}
+We prove the uniform quantitative binary Elliott theorem by combining a mean-value estimate with a moment bound for a nonbacktracking arithmetic graph. Let $f$ and $g$ be $1$-bounded complex multiplicative functions. If either function $u$ has a large harmonic deficit $\sum_{p\le X}(1-|u(p)|)/p$, a bound for the mean of $|u|$ gives the required decay. In the remaining large-scale case, we choose prime intervals on which both functions retain harmonic mass and dilate the correlation by products of primes. Short exponential sums control the error in centering the divisibility indicators. We expand a Hilbert--Schmidt moment of the graph operator into pairs of walks. The complex coefficient of each pair is independent of the translation, so averaging over translations before taking absolute values preserves cancellation within each pair.
+This gives a bound of $O(XL^{-\lambda})$ for the ordinary sum of $f(n)g(n+h)$ over $1\le n\le X$ in any residue class, uniformly for $X\ge3$ and $1\le h\le L^{1/100}$. Here $A,\lambda>0$ are absolute and $L=\min\{(\log X)^{1/A},e^{M_*(f;X)/40}\}$, where $M_*$ is the infimum of the squared pretentious distance from $f$ to Dirichlet character twists in a window depending on $X$. We give a complete Lean~4 formalization of the theorem, including the prime distribution, short exponential sum and graph moment estimates used in its proof.
+\end{abstract}
+\maketitle
+\enlargethispage{3pt}
+
+\section{Introduction}\label{sec:main}
+Elliott's conjecture relates the correlation of multiplicative functions along distinct linear forms to their behavior on the primes \cite{Elliott,MRT}. For two functions the obstruction is already visible at shift one. If $f(n)=n^{it}$ and $g(n)=n^{-it}$ for fixed real $t$, then $f(n)g(n+1)\to1$. On an arithmetic progression one must also allow Dirichlet characters. The distance of $f$ from the functions $n\mapsto\chi(n)n^{it}$ measures this obstruction at a given scale. We use it to bound the ordinary mean of $f(n)g(n+h)$ in a single residue class. Each integer has weight one, and the shift $h$ may vary with the scale.
+
+Matom\"aki, Radziwi\l\l{} and Tao obtained a quantitative bound for ordinary correlations averaged over shifts. Their short exponential sum estimate is one of the inputs to our proof \cite[Thms.~1.6 and~1.7]{MRT}. For fixed nonproportional affine forms, Tao proved cancellation under a quantitative nonpretentiousness condition using the logarithmic weight $1/n$ \cite[Thm.~1.3]{Tao}. Tao and Ter\"av\"ainen obtained a quantitative ordinary estimate in arithmetic progressions on dyadic intervals $(N,2N]$. In the nonpretentious case their estimate holds for all $N\in[\sqrt{Y},Y]\setminus\mathcal E$, with $(\log Y)^{-1}\int_{\mathcal E}dt/t\ll\mathcal L^{-c}$. Here $1\le\mathcal L\le\log Y$ measures nonpretentiousness and $c>0$ is absolute \cite[Thm.~3.1]{TT}.
+
+For ordinary averages at every scale, OpenAI used a nonbacktracking arithmetic graph to obtain a power saving in $\log X$ for the Liouville function on fixed nonproportional affine forms. For general $1$-bounded multiplicative functions, the same paper proves qualitative cancellation on fixed forms when at least one function is uniformly nonpretentious \cite[Thms.~1.1--1.2 and Cor.~1.3]{OAI}. Here the finite-scale distance uses a character window that grows with $X$. It gives a rate for each admissible shift and each residue class at every real $X\ge3$. In particular the functions, shift, modulus and residue can all be chosen anew at each scale.
+
+Zhengwang Luo proposed the analytic proof presented here. An earlier public manuscript, signed Anon., gives the analytic argument and states the estimates for arbitrary moduli, growing moduli with density normalization, and fixed shifts and moduli at every scale \cite[Thm.~1.1 and \S\S2--5]{Anon}. We prove these estimates with a common choice of constants and make explicit how much of the decay exponent remains when the modulus grows. We give a complete Lean proof of the joint statement. Sections~\ref{sec:inputs} and~\ref{sec:rate} establish the correlation bound, and \sectionref{sec:normalize} gives the dependence on the modulus. The precise Lean declaration and its verification records appear in \sectionref{sec:certificate}.
+
+Write $\N_+=\{1,2,\ldots\}$. A function $f\colon\N_+\to\C$ is \emph{$1$-bounded multiplicative} if $|f(n)|\le1$ and $f(mn)=f(m)f(n)$ whenever $\gcd(m,n)=1$. Multiplication by $f(1)$ fixes every $f(n)$, so either $f(1)=1$ or $f$ vanishes identically. For a real $X\ge3$, integers $h,\ell\ge1$, and $b\in\Z$, put
+\begin{equation}\label{eq:corr}
+ S_{h,\ell,b}(X)=\sum_{\substack{1\le n\le X\\ n\equiv b\pmod\ell}} f(n)g(n+h),
+ \qquad F_{h,\ell,b}(X)=X^{-1}S_{h,\ell,b}(X).
+\end{equation}
+When the parameters are fixed we abbreviate the second expression to $F$. The factor $\ell$ in $\ell F$ compensates for the density $1/\ell$ of the progression.
+
+For a second $1$-bounded function $u$, define the squared pretentious distance and its infimum by
+\begin{align}
+ \mathbb D(f,u;z)^2&=\sum_{p\le z}\frac{1-\RePart(f(p)\overline{u(p)})}{p},\notag\\[-2pt]
+ M_*(f;X)&=\inf_{\substack{1\le q\le (\log(2X^2))^{1/125}\\ \chi\bmod q,\ |t|\le X^2}}
+        \mathbb D(f,\chi n^{it};X/2)^2.\label{eq:distance}
+\end{align}
+Here $p$ runs over primes, $q$ over integers, $\chi$ over all Dirichlet characters modulo $q$, and $t$ over real numbers. Thus principal and imprimitive characters are included. For $A>0$ and $\gamma\ge0$ set
+\begin{equation}\label{eq:scale}
+ L=\min\{(\log X)^{1/A},\ e^{M_*(f;X)/40}\},\qquad
+ E_\gamma=e^{-\gamma M_*(f;X)/40}+(\log X)^{-\gamma/A}.
+\end{equation}
+All logarithms are natural. The summands in the squared distance are nonnegative, and the character of modulus one with $t=0$ is admissible. In particular $M_*\ge0$ and $L\ge1$.
+
+\begin{theorem}[The uniform quantitative binary Elliott theorem]\label{thm:main}
+There exist absolute constants $A\ge1000$, $\lambda>0$ and $C>0$ for which the following assertions hold. In each assertion $X\ge3$ is real, $f,g$ are $1$-bounded multiplicative functions, and $b\in\Z$ is arbitrary.
+\begin{enumerate}
+\item For every integer $1\le h\le L^{1/100}$ and every integer $\ell\ge1$,
+\begin{equation}\label{eq:allmod} |F_{h,\ell,b}(X)|\le C E_\lambda. \end{equation}
+\item For the same shifts, every real $0\le\sigma\le\lambda$ and every integer $1\le\ell\le L^\sigma$ satisfy
+\begin{equation}\label{eq:trade} \ell\,|F_{h,\ell,b}(X)|\le C E_{\lambda-\sigma}. \end{equation}
+In particular, $\ell\le L^{\lambda/4}$ gives the bound $C E_{\lambda/2}$ with the same $C$.
+\item For each fixed pair of integers $h,\ell\ge1$ there is $C_{h,\ell}>0$ such that for every $X\ge3$,
+\begin{equation}\label{eq:fixed} \ell\,|F_{h,\ell,b}(X)|\le C_{h,\ell} E_{\lambda/2}. \end{equation}
+One may take $C_{h,\ell}=\ell(C+h)$ for the constants chosen in the proof.
+\end{enumerate}
+\end{theorem}
+The functions may be chosen anew for each $X$. Ordinary coprime multiplicativity suffices. The shift and the progression can share prime factors, and the residue may be any integer. The proof of Theorem~1.1 in \cite[\S5]{Anon} already gives $3\lambda/4$ at $\sigma=\lambda/4$ before passing to $\lambda/2$. Formula~\eqref{eq:trade} records the whole interval of exponents with one set of witnesses. The endpoints have different uses. At $\sigma=0$ one has $\ell=1$, whereas $\sigma=\lambda$ gives a bound without decay.
+
+\section{Three inputs to the formal proof}\label{sec:inputs}
+The upstream assembly accepts a prime estimate, a short-interval estimate and a graph moment estimate. Each has its own normalizations. We describe how the three proofs enter the argument of \sectionref{sec:rate}.
+
+\subsection{Primes in the two classes modulo five}
+Let $\vartheta_1(x)$ sum $\log p$ over $p\le x$ with $p\equiv1\pmod5$, and let $\vartheta_{\ne1}(x)$ sum over the complementary primes. The required estimates, for some $c>0$ and all sufficiently large real $x$, are
+\begin{equation}\label{eq:pnt}
+ \vartheta_1(x)=\tfrac14x+O(xe^{-c\sqrt{\log x}}),\qquad
+ \vartheta_{\ne1}(x)=\tfrac34x+O(xe^{-c\sqrt{\log x}}).
+\end{equation}
+We use the formal Siegel--Walfisz theorem on the von Mangoldt sum in reduced residue classes, at logarithmic exponent one \cite{SX}. For integer $N\ge e^{105}$ every modulus $3\le q\le105$ satisfies $q\le\log N$, as required by the community reduction. At $q=5$ each reduced class has main term $N/4$. To pass from the von Mangoldt sum to a prime sum, group the powers $p^k$ with $k\ge2$ by their base. Each base $p\le\sqrt N$ contributes at most $\log N$, so the total is at most $\sqrt N\log N$. The prime $5$ contributes at most $\log5$ to the complementary class. Taking $N=\lfloor x\rfloor$ changes the main term by at most one. After decreasing $c$, all these errors fit in~\eqref{eq:pnt}. In Lean, \code{ElliottAudit.theta} supplies exactly the two estimates requested, including the real endpoint \cite{Community}.
+
+\subsection{Short exponential sums}
+For $10\le H\le Y$ let $Q=\min\{(\log Y)^{1/125},(\log H)^5\}$. Write $M(f;Y,Q)$ for the infimum of $\mathbb D(f,\chi n^{it};Y)^2$ over $1\le q\le Q$, all $\chi\bmod q$, and $|t|\le Y$. For $f(1)=1$, the form of the Matom\"aki--Radziwi\l\l--Tao estimate used by the assembly is
+\begin{multline}\label{eq:mrt}
+ \frac1{HY}\int_0^Y \left|\sum_{\substack{n\ge1\\ x\le n\le x+H}} f(n)e(\alpha n)\right|\,dx\\
+ \ll e^{-M(f;Y,Q)/20}+\frac{\log\log H}{\log H}+(\log Y)^{-1/700},
+ \qquad e(s)=e^{2\pi i s}.
+\end{multline}
+The constant is uniform in real $\alpha$, $Y$, $H$ and $f$. The positive-integer convention in the integral agrees with~\eqref{eq:corr}. Partial centering in the graph proof produces sums with additive phases, so uniformity in $\alpha$ is essential. The community proof supplies the precise finite sum and interval-integral statement, including the cutoffs $Q$ and $Y$. The scale comparisons that relate this input to $M_*(f;X)$ are made separately in the Elliott development \cite[Thm.~1.7]{MRT}\cite{Community,Anon}.
+
+\subsection{Moments with deterministic phases}\label{sec:words}
+On a finite block, let $B_t(s)$ be the unphased matrix for a directed letter $s$ at translation $t$. For coefficients $c_s$ independent of $t$, with $|c_s|\le1$, put $H_t=\sum_s c_s B_t(s)$. For a word $w=(s_1,\ldots,s_k)$ let $B_t(w)=B_t(s_1)\cdots B_t(s_k)$ and $c(w)=\prod_i c_{s_i}$. Given nonnegative weights $\mu_t$, expansion of the squared Hilbert--Schmidt norm gives
+\begin{align}
+ \sum_t\mu_t\|H_t^k\|_{\HS}^2
+ &=\sum_{i,j,w,v}c(w)\overline{c(v)}
+       \sum_t\mu_t B_t(w)_{ij}\overline{B_t(v)_{ij}}\notag\\
+ &\le\sum_{i,j,w,v}
+     \left|\sum_t\mu_t B_t(w)_{ij}\overline{B_t(v)_{ij}}\right|.\label{eq:words}
+\end{align}
+For each pair $w,v$, the phases factor out of the translation sum. Taking the absolute value at that point preserves cancellation over $t$. The same upper bound holds with $H_t^k$ replaced by $\sum_w a_w B_t(w)$ for arbitrary coefficients $|a_w|\le1$ independent of $t$. Taking it term by term in $t$ would discard that cancellation. A bound on a single trace after summing over words would also allow cancellations between words that the phases could undo. The community proof bounds the right-hand side of~\eqref{eq:words} for the arithmetic graph. Two further estimates, for the mass removed by the graph cuts and for the mean of a truncated site weight, are already proved in the Elliott project \cite[\S5 and Appendix~A]{Anon}\cite{Community}.
+
+\section{Decay for every modulus}\label{sec:rate}
+We give the deduction from the analytic estimates in \cite[\S\S2--5]{Anon}, now available with the inputs of \sectionref{sec:inputs}. Write $F$ as in~\eqref{eq:corr}. The stronger intermediate rate uses a single power of the minimum scale.
+
+\begin{proposition}\label{prop:rate}
+There exist absolute $A\ge1000$, $0<\lambda\le1/100$ and $C>0$ such that, for every $X,f,g,b$ as in Theorem~\ref{thm:main}, every $1\le h\le L^{1/100}$ and every $\ell\ge1$,
+\begin{equation}\label{eq:rate} |F|\le CL^{-\lambda}. \end{equation}
+\end{proposition}
+\begin{proof}
+If either function vanishes on the positive integers, the sum is zero. In the remaining cases both functions take the value one at one. Fix $A$ large enough for the graph moment estimate, and then an absolute band mass $W\ge10$ large enough for the spectral estimate in \cite[\S5]{Anon}. Set
+\begin{equation}\label{eq:budget}
+     a=\frac{1}{2400W},\qquad \lambda=\frac{1}{200000W}.
+\end{equation}
+We have $X\ge\exp(L^A)$ by~\eqref{eq:scale}. For bounded $L$, enlarge $C$ and use $|F|\le1$. Each progression contains at most $X/\ell+1$ terms. Thus for $\ell\ge L^\lambda$ we have $|F|\le\ell^{-1}+X^{-1}\le2L^{-\lambda}$. It remains to consider large $L$ and $\ell<L^\lambda$.
+
+\smallskip\noindent\emph{The mean when one function loses mass on the primes.}
+For $u=f$ or $g$ write $v(n)=|u(n)|$ and $\Delta_u(X)=\sum_{p\le X}(1-v(p))/p$. To estimate the mean of $v$, put $H_v(X)=\sum_{n\le X}v(n)/n$, with all integer sums starting at one. For each exact prime power divisor $p^k\parallel n$ we have $v(n)=v(p^k)v(n/p^k)$. Expanding $\log n$ over these divisors and relaxing the coprimality condition gives
+\[
+ \sum_{n\le X}v(n)\log n
+ \le \sum_{m\le X}v(m)\sum_{p^k\le X/m} k\log p
+ \ll X H_v(X).
+\]
+Indeed, Chebyshev's bound $\sum_{p\le t}\log p\ll t$ handles $k=1$. For $k\ge2$ the inner sum up to $T$ is $O(\sqrt T\,(\log(2T))^2)=O(T)$, by summing $k\,T^{1/k}$ for $k\le\log T/\log 2$. Since $\log(X/n)\le X/n$, it follows that $(\log X)\sum_{n\le X}v(n)\ll X H_v(X)$. Positivity, the Euler product and Mertens' estimate now give
+\[
+ H_v(X)\le \prod_{p\le X}\left(1+\frac{v(p)}p+\frac1{p(p-1)}\right)
+ \ll \exp\!\left(\sum_{p\le X}\frac{v(p)}p\right)
+ \ll (\log X)e^{-\Delta_u(X)}.
+\]
+Thus the ordinary mean of $|u|$ is $O(e^{-\Delta_u(X)})$. When $\Delta_f(X)\ge\lambda\log L$, dropping the progression condition proves~\eqref{eq:rate}. For $g$ the shift adds at most $h$ terms beyond $\lfloor X\rfloor$, whence
+\[
+ |F|\le X^{-1}\sum_{1\le n\le X}|g(n+h)|
+ \ll e^{-\Delta_g(X)}+h/X.
+\]
+The endpoint term is $O(L^{-\lambda})$ by $h\le L^{1/100}$ and $X\ge\exp(L^A)$. This proves the rate when either defect is at least $\lambda\log L$.
+
+\smallskip\noindent\emph{Prime bands and retained mass.}
+Assume now $\max(\Delta_f(X),\Delta_g(X))<\lambda\log L$. Put $r_p=|f(p)g(p)|$. Since $e^L\le X$ and $1-r_p\le(1-|f(p)|)+(1-|g(p)|)$,
+\begin{equation}\label{eq:defect}
+ \sum_{p\le e^L}\frac{1-r_p}{p}<2\lambda\log L.
+\end{equation}
+Let $M=\lfloor\log L/(1200W)\rfloor$, $J=\lfloor a\log L\rfloor$, and $Y_m=L^{199/200}e^{6Wm}$ for $0\le m\le M$. In each band $Y_{m-1}\le\log p<Y_m$ use the primes $p\equiv1\pmod5$. Partial summation in~\eqref{eq:pnt} gives harmonic mass $\tfrac14\log(Y_m/Y_{m-1})+o(1)=3W/2+o(1)$ uniformly in $m$. The error is uniform because all the lower endpoints tend to infinity and the integral of the prime theorem error has a convergent tail. Thus each mass lies in $[W,2W]$. The sum of the upper endpoints $Y_m$ is less than $2L$ by the geometric series formula.
+
+Call a band good when its share of the sum in~\eqref{eq:defect} is at most $W/100$. There are at most $(200\lambda/W)\log L$ bad bands. Dividing this bound by $M$ gives a limiting upper bound of $6/(5W)\le0.12$. For all sufficiently large $L$ we can therefore select $J=\lfloor M/2\rfloor$ good bands. Denote their prime sets by $P_i$, their masses by $V_i$, and write $V_*=\prod_iV_i$. From each $P_i$ choose one prime and form their product $d$. It satisfies $\log d<2L$. Independently, let $q$ range over squarefree products from the disjoint supply
+\[
+ Q=\{p:L^{100}<p\le e^L,\ p\not\equiv1\pmod5\},\qquad
+ \EulerMass=\prod_{p\in Q}(1+4/p).
+\]
+For large $L$ all primes in these two supplies exceed $L^{100}$ and hence are coprime to $h\ell$.
+
+Set $u(q)=4^{\omega(q)}$, where $\omega$ counts distinct prime divisors, $\eta=e^{-J}$ and $T_j=Xe^{j\eta}$. For $0\le j\le\lfloor100L/\eta\rfloor$ let $\mathcal B_j$ consist of the pairs above satisfying $\omega(q)\le100\log L$ and $j\eta\le\log(dq)<(j+1)\eta$. We claim that
+\begin{equation}\label{eq:retained}
+ \eff:=\sum_j\sum_{(d,q)\in\mathcal B_j}\frac{u(q)|f(dq)g(dq)|}{dq}
+ \ \ge\ \tfrac12 L^{-11\lambda}\EulerMass V_* .
+\end{equation}
+To see this, set $E_i=\sum_{p\in P_i}(1-r_p)/p$, $V_i'=V_i-E_i$ and $\EulerMass'=\prod_{p\in Q}(1+4r_p/p)$. Each $E_i/V_i\le1/100$. The inequalities $-\log(1-x)\le x/(1-x)$ and $\log(1+x)\le x$ give
+\begin{align*}
+ \log\frac{V_*}{\prod_iV_i'}
+ &\le\frac{100}{99W}\sum_i E_i\le\frac{200\lambda}{99W}\log L,\\
+ \log\frac{\EulerMass}{\EulerMass'}
+ &\le\sum_{p\in Q}\frac{4(1-r_p)}{p+4r_p}\le8\lambda\log L.
+\end{align*}
+By coprime multiplicativity, the total weight before truncation is $\EulerMass'\prod_iV_i'$. This is at least $L^{-11\lambda}\EulerMass V_*$ since $W\ge10$.
+
+Divide the weights by their sum. Under the resulting probability law, the prime from $P_i$ has probabilities $r_p/(pV_i')$, and a padding prime $p$ is included with probability $4r_p/(p+4r_p)\le4/p$. All these choices are independent. Partial summation of the second estimate in~\eqref{eq:pnt} yields $\sum_{p\in Q}(\log p)/p\le L$ and $\sum_{p\in Q}1/p\le\log L$ for large $L$ (the leading coefficient is $3/4$). Hence $\mathbb E\log q\le4L$ and $\mathbb E\omega(q)\le4\log L$. As $\log d<2L$, any omitted pair has $\log q>98L$ or $\omega(q)>100\log L$. Markov's inequality bounds their total probability by $4/98+4/100<1/2$, proving~\eqref{eq:retained}. The graph estimates below use the original weights $u(q)$ and the original product $\EulerMass$.
+
+\smallskip\noindent\emph{Centering the divisibility conditions.}
+Set $s(z)=z/|z|$ for $z\ne0$ and $s(0)=0$. Give each pair the phase $a_{d,q}=\overline{s(f(dq)g(dq))}$. For bin $j$ consider the correlation
+\begin{multline}\label{eq:bin}
+ C_j=\frac1{T_j}\sum_{1\le n\le T_j}\sum_{(d,q)\in\mathcal B_j}
+ \ind_{q\mid n}\,\ind_{n\equiv bdq\, (\mathrm{mod}\,\ell)}\,u(q)a_{d,q}\\
+ {}\times\prod_{p\mid d}\bigl(\ind_{p\mid n}-p^{-1}\bigr)f(n)g(n+hdq).
+\end{multline}
+Expand the product by choosing the constant term at the primes of $z\mid d$. Write $d=d'z$ and $r=qd'$. The term carries the coefficient $(-1)^{\omega(z)}/z$ and requires $n=rv$. Except when a prime of $r$ divides $v$ or $v+hz$, coprime multiplicativity extracts $f(r)g(r)$. With $Y=\lfloor T_j/r\rfloor$ the count of such exceptions is at most $2\sum_{p\mid r}(Y/p+1)$. All primes here exceed $L^{100}$, $\omega(r)\ll\log L$, and $Y\gg X$. After normalization the error is $O((\log L)L^{-100}+(\log L)/X)$ times $u(q)/(dq)$ for each divisor $z$. Summing over the $2^J$ divisors and the disjoint bins costs $O(\EulerMass V_* L^{-98})$.
+
+When $z=1$, we have $r=dq$. The congruence reduces to $v\equiv b\pmod\ell$, since $(dq,\ell)=1$. The phase times $f(dq)g(dq)$ is $|f(dq)g(dq)|$. Replacing the real endpoint $T_j/(dq)\in(Xe^{-\eta},X]$ and its normalization by $X$ costs $O(\eta+X^{-1})$ in the mean of a $1$-bounded sequence. Thus these terms produce $\eff F$ with error $O(\EulerMass V_*(\eta+X^{-1}))$, in addition to the exceptions already counted.
+
+For $z>1$ fix $j,q,d'$ and collect the possible $z$ in a set $Z$. Their log range has length at most $\eta$. If $Z$ is nonempty, let $D=\min Z$. Then $Z\subset[D,2D)$ and $e^{L^{199/200}}/2\le D\le e^{2L}$. Each $z$ is free of primes up to $\exp(L^{99/100})$. Because $T_j/r\in(Xze^{-\eta},Xz]$ and $z\le e^{2L}$, we have $X/2\le Y\le Y+1\le X^2$ for large $L$. The sign and phase in the remaining sum give coefficients $c_z$ with $|c_z|\le1$, since $s(f(rz)g(rz))=s(f(r)g(r))s(f(z)g(z))$. Partition $Z$ by residue modulo $\ell$. On a part $Z'$ the condition $v\equiv bz\pmod\ell$ is a single fixed class, say $v\equiv b_0$.
+
+Here is the estimate for that class. Put $H=hD$ and $B(\theta)=\sum_{z\in Z'}(c_z/z)e(hz\theta)$. The fourth-moment estimate for rough shifts in \cite[\S4]{Anon} gives
+\[
+ \int_0^1 |B(\theta)|^4\,d\theta \ll D^{-1}L^{-396/100}.
+\]
+It applies to $Z'$ since the equality of the two sums of two frequencies $hz$ is equivalent to equality before multiplication by $h$. Averaging the prefix over translates by $1,\ldots,H$ costs $O(H/Y)$, as $\sum_{z\in Z'}|c_z|/z\le1$. For each origin $1\le v\le Y$, define
+\[
+ P_v(\theta)=\sum_{m=1}^H f(v+m)\ind_{v+m\equiv b_0\, (\mathrm{mod}\,\ell)} e(m\theta),\qquad
+ R_v(\theta)=\sum_{a'=1}^{3H}g(v+a')e(-a'\theta).
+\]
+The integral of $B P_v R_v$ over $[0,1]$ selects exactly $a'=m+hz$, since $hz<2H$. Summing the integrals over $v$ and dividing by $YH$ gives the translated average.
+
+Uniformly in $\theta$, we have $\sum_{v=1}^Y|P_v(\theta)|\ll YH L^{-81/100}$. To see this, expand the residue indicator in additive characters. Their coefficients have total absolute value one. For each resulting frequency, the short sum in~\eqref{eq:mrt} at $x\in(v,v+1)$ runs through $v+1,\ldots,v+H$. Thus integration up to $Y+1$ covers all $Y$ windows, including the last. At this scale the prime cutoff is at least $X/2$ and the character and height ranges lie in those of~\eqref{eq:distance}. The distance term is at most $e^{-M_*/20}\le L^{-2}$. Since $\log H\gg L^{199/200}$ and $\log Y\gg L^{1000}$, the remaining terms in~\eqref{eq:mrt} are $O(L^{-81/100})$.
+
+Split the frequency integral at $\tau=L^{-21/20}$. Where $|B|\le\tau$, Parseval and Cauchy--Schwarz bound the normalized contribution by $\sqrt3\,\tau$. On the complement use $|B|\le |B|^4/\tau^3$ and the pointwise bound $3H$ for the $g$-polynomial. This gives
+\[
+ \ll H L^{-81/100}\tau^{-3}D^{-1}L^{-396/100}
+ =hL^{-162/100}\le hL^{-31/20}.
+\]
+The endpoint error $H/Y$ also fits in $O(L^{-21/20})$. We thus obtain $O(L^{-21/20}+hL^{-31/20})$ for one class. Summing over at most $\ell$ classes and $O(L/\eta)$ bins gives a factor $O(\ell L/\eta)$. The exterior weights contribute at most $2^J\EulerMass V_*$, since $\sum_q u(q)/q=\EulerMass$ and $\prod_i(1+V_i)\le2^JV_*$ bounds the sum of the reciprocal partial products $d'$. Combining the cases $z=1$ and $z>1$ gives
+\begin{multline}\label{eq:center}
+ \frac{|\sum_j C_j-\eff F|}{\EulerMass V_*}\ll
+ \eta+X^{-1}+L^{-98}\\
+ {}+\ell\,2^J\eta^{-1}\bigl(L^{-1/20}+hL^{-11/20}\bigr)\ll L^{-a}.
+\end{multline}
+Indeed $\eta\le e L^{-a}$, $2^J\eta^{-1}\le L^{(1+\log2)a}$, $h\le L^{1/100}$ and $\ell<L^\lambda$. The inequality $(2+\log2)a+\lambda<1/20$ follows from~\eqref{eq:budget}.
+
+\smallskip\noindent\emph{Summing the graph estimates.}
+Let $K=e^{4J}$ and use blocks of length $M_B=\lceil e^{103L}\rceil$. Let $C_j^\circ$ denote~\eqref{eq:bin} restricted to the regular edges of the graph of \cite[\S5 and Appendix~A]{Anon}. Its deletion estimate bounds the omitted contribution in absolute value by
+\begin{equation}\label{eq:cut}
+ \sum_j|C_j-C_j^\circ|\ll \EulerMass V_*
+ \left[2^J\bigl(K^{-1}+L^{-100}+e^{-2WJ}\bigr)+e^{-L^{9/10}}\right].
+\end{equation}
+It applies unchanged to~\eqref{eq:bin}, since the phases, residue indicator and both multiplicative functions have modulus at most one. Each term in brackets is $O(e^{-J})$.
+
+On a regular block write $U_d$ for the weighted forward-edge operator with label $d$, summed over $q$, and let $E$ project to sites with at most $6WJ$ prime divisors from the selected bands. Split $U_d$ into the self-adjoint operators $U_d+U_d^*$ and $i(U_d-U_d^*)$. For each sign let $H_t$ be the nonbacktracking operator at origin $t$. At $k=\lfloor L\rfloor$ the wordwise estimate of \sectionref{sec:words} bounds the translation mean of $\|H_t^k\|_{\HS}^2$ by $[K(C_2\sqrt W)^J]^{2k}$ for an absolute $C_2$. Since $\rho(H_t)^{2k}\le\|H_t^k\|_{\HS}^2$, where $\rho$ denotes spectral radius, Markov's inequality shows that the fraction of origins at which either radius exceeds $eK(C_2\sqrt W)^J$ is at most $2e^{-2k}$.
+
+On the remaining blocks the transfer lemma bounds the compressed operator by
+\[
+ \Big\|E\Big(\sum_d U_d\Big)E\Big\|\le K(C_3\sqrt W)^J.
+\]
+Indeed, for either self-adjoint part $A_d$ the weighted row estimate gives $\|A_d\|\le2K$ and $\sum_d\|A_d v\|^2\le4K^2(8W)^J\|v\|^2$ for $v=Ev$. The transfer lemma bounds the compressed sum of the $A_d$ by three times the maximum of $2K$, $2K(8W)^{J/2}$ and the corresponding spectral radius. Recombining the two parts gives the displayed bound with $C_3$ depending only on $C_2$ \cite[Lemma~8.1]{OAI}\cite[\S5]{Anon}.
+
+Write $w(n)=\sum_{q\mid n}u(q)$, summed over squarefree products from $Q$, and let $\omega_Q(n)$ count the primes from $Q$ dividing $n$. At a block site $n=t+i+1$ put $s_n=\sqrt{w(n)}\,\ind_{\omega_Q(n)\le400\log L}$. The two test vectors are the projections under $E$ of $(s_n\overline{f(n)})_i$ and $(s_n g(n))_i$. The truncated site-weight estimate bounds the translation mean of each squared norm by $2M_B\EulerMass$. Cauchy--Schwarz therefore gives a regular-block contribution $\ll \EulerMass K(C_3\sqrt W)^J/L$ after the graph normalization by $LM_B$. On exceptional blocks the elementary row bound $(K/L)5^{400\log L}(8W)^J$ is polynomial in $L$ for the chosen $W$. Also, an interior edge of length $hdq$ is counted by $M_B-hdq$ translates, and $hdq/M_B\le e^{-2L}$ for large $L$. The boundary sites cost a proportion $O(M_B/T_j+T_j^{-1})$. The exceptional and boundary contributions together are $O(e^{-L/2})$. This yields the per-bin bound used in the formal proof,
+\[
+ |C_j^\circ|\ll \frac{\EulerMass K}{L}(C_3\sqrt W)^J+e^{-L/2}.
+\]
+There are $O(L/\eta)$ bins and $V_*\ge W^J$. Choose $W$ so that $e^5 C_3/\sqrt W\le e^{-1}$, which is possible because $C_3$ precedes $W$. The principal term divided by $\EulerMass V_*$ then sums to $O((e^5 C_3/\sqrt W)^J)=O(e^{-J})$. The exponential remainder satisfies the same bound. By~\eqref{eq:cut},
+\begin{equation}\label{eq:spec}
+ \left|\sum_j C_j\right|\ll \EulerMass V_* L^{-a}.
+\end{equation}
+Equations~\eqref{eq:center} and~\eqref{eq:spec} bound $|\eff F|$ by this last quantity. Division by~\eqref{eq:retained} leaves exponent $a-11\lambda=(217/3)\lambda>\lambda$. This proves~\eqref{eq:rate} in the final case. All implied constants and the lower threshold on $L$ were chosen before $X,f,g,h,\ell,b$.
+\end{proof}
+
+\section{Density normalization and fixed shifts}\label{sec:normalize}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Use the three witnesses of Proposition~\ref{prop:rate}. For $\gamma\ge0$, taking a negative power of the minimum in~\eqref{eq:scale} gives
+\begin{equation}\label{eq:error}
+ L^{-\gamma}=\max\{(\log X)^{-\gamma/A},e^{-\gamma M_*/40}\}\le E_\gamma.
+\end{equation}
+Equations~\eqref{eq:rate} and~\eqref{eq:error} give~\eqref{eq:allmod}. For $\sigma\ge0$, the two inequalities $L^\sigma\le e^{\sigma M_*/40}$ and $L^\sigma\le(\log X)^{\sigma/A}$ give, term by term,
+\begin{equation}\label{eq:lossexp}
+ L^\sigma E_\lambda\le e^{-(\lambda-\sigma)M_*/40}+(\log X)^{-(\lambda-\sigma)/A}
+ =E_{\lambda-\sigma}.
+\end{equation}
+Multiplication of~\eqref{eq:allmod} by $\ell\le L^\sigma$ proves~\eqref{eq:trade}. Since $M_*\ge0$ and $\log X>1$, $E_\gamma$ decreases with $\gamma$. At $\sigma=\lambda/4$ we may thus replace $E_{3\lambda/4}$ with $E_{\lambda/2}$.
+
+Now fix $h,\ell\ge1$. When $h\le L^{1/100}$, Proposition~\ref{prop:rate} and $L\ge1$ give $|F|\le C L^{-\lambda/2}$. When $h>L^{1/100}$, our choice $\lambda/2\le1/100$ implies $L^{\lambda/2}<h$. The bound $|F|\le1$ then gives $|F|\le hL^{-\lambda/2}$. Multiplying by $\ell$ and applying~\eqref{eq:error} proves~\eqref{eq:fixed} with $C_{h,\ell}=\ell(C+h)$.
+\end{proof}
+
+\begin{corollary}\label{cor:sequence}
+Let $X_j\to\infty$, and let $f_j,g_j$ be $1$-bounded multiplicative functions such that $M_*(f_j;X_j)\to\infty$. Fix $0\le\sigma<\lambda$. For any choices $1\le h_j\le L_j^{1/100}$, $1\le\ell_j\le L_j^\sigma$ and $b_j\in\Z$, one has $\ell_j|S_{h_j,\ell_j,b_j}(X_j)|/X_j\to0$, where $L_j$ uses $f_j$ at $X_j$.
+\end{corollary}
+\begin{proof}
+Both terms of $E_{\lambda-\sigma}$ tend to zero, since $\lambda-\sigma>0$. Apply~\eqref{eq:trade} with the same $C$ at each $j$.
+\end{proof}
+
+There is a concrete obstruction to extending normalized decay to every modulus. Following the primorial example in \cite[\S6]{Anon}, let $\ell_y=\prod_{p\le y}p$, $X=\ell_y$, $h=b=1$, $f(n)=\ind_{\gcd(n,\ell_y)=1}$ and $g(n)=1$. The progression contains exactly the integer $1$, so $\ell_y|F|=1$. Yet each $p\le y$ contributes $1/p$ to the distance from every twisted character as soon as $y\le X/2$. Hence $M_*(f;X)\ge\sum_{p\le y}1/p\to\infty$. In the notation of~\eqref{eq:corr} the three sizes are $|S|=1$, $|F|=1/X$, and $\ell_y|F|=1$, as permitted by~\eqref{eq:allmod}.
+
+\section{The formal certificate}\label{sec:certificate}
+The companion archive exposes the declaration \code{ElliottAudit.binary_elliott_full}. Its type begins with three existential quantifiers for $A,\lambda,C$. The moving estimates and the fixed estimates occur in their joint conclusion. The proofs of the modulo-five, short exponential sum and word moment inputs are the closed declarations \code{ElliottAudit.theta}, \code{ElliottAudit.mrt} and \code{ElliottAudit.trace}. The short-sum and moment components reuse the pinned community proofs. The modulus-five component combines the community prime-power reduction with the unconditional Siegel--Walfisz port distributed in the small-cofactor repository \cite{Community,SX}. The prime estimate used here is unconditional.
+
+Lean encodes $h,\ell$ as natural numbers with separate positivity hypotheses, $b$ as an integer, and the prefix as the integer interval from $1$ to $\lfloor X\rfloor$. The value assigned to a function at zero enters neither the correlation nor the distance. The definition \code{MovingEstimates} contains both normalizations and quantifies $\sigma$ after the witnesses. In \code{FixedEstimates} the quantifier for $C_{h,\ell}$ precedes those for $X,f,g,b$. These placements express the uniformities in Theorem~\ref{thm:main} directly.
+
+The release build used Lean 4.36.0 and Mathlib revision \code{fc4f59e577fe}. The release build and a rebuild from the public proof revision each compiled all 351 project modules into a separate empty output directory using the same pinned library caches. Lean's \code{#print axioms} reports \code{propext}, \code{Classical.choice} and \code{Quot.sound} for the final theorem. In both builds, the independent checker \code{nanoda} accepted the 95,906 exported declarations with zero typechecking errors. The two exports have identical SHA-256 digests. Each checker report records one diagnostic while printing the axiom summary. The source manifest and reconstruction commands are in the \href{https://github.com/GFRIEND-Eunha-Yuju/uniform-binary-elliott-lean/tree/98d94156e3178a2550b5e0e77e49fb67c6e4b326}{public proof release}. The \href{https://github.com/GFRIEND-Eunha-Yuju/uniform-binary-elliott-lean/tree/60bfffc3f7bea36333a388744a05364aba092f96/evidence}{verification archive} contains the checker configuration, both sets of logs and the export digests.
+
+\noindent Theorem~\ref{thm:main} has been fully formally verified in Lean.
+
+\section*{Acknowledgments}
+Both authors thank the contributors from the \href{https://www.goldbach.tech/}{Goldbach Open Conjecture Platform} and the Zhihu AI4S Community.
+
+\begin{thebibliography}{9}
+\bibitem{Anon} Anon., \emph{Uniform quantitative binary Elliott correlations and unconditional all-scales Erd\H{o}s--Pomerance--S\'ark\"ozy asymptotics}. Manuscript and Lean development, revision \code{9c96d9e6c965}, 2026. \href{https://github.com/Visio-Vanitas/all-scales-eps-elliott/blob/9c96d9e6c965f45ed619282d6a56b16301c3eaa8/paper/main.tex}{\textit{Pinned manuscript}}.
+\bibitem{Community} Contributors to \emph{goldbach-proofs}, community Lean proofs of the short exponential sum, word moment, and auxiliary prime estimates, revision \code{2c3198ce6721}, 2026. \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/2c3198ce6721003fdadeb4c36b0bcf45cbb7d38a/lean/Conjectures/Erdos}{\textit{Pinned source}}.
+\bibitem{Elliott} P. D. T. A. Elliott, \emph{On the correlation of multiplicative functions}, Notas Soc. Mat. Chile \textbf{11} (1992), no.~1, 1--11.
+\bibitem{MRT} K. Matom\"aki, M. Radziwi\l\l{} and T. Tao, \emph{An averaged form of Chowla's conjecture}, Algebra Number Theory \textbf{9} (2015), 2167--2196. \href{https://doi.org/10.2140/ant.2015.9.2167}{doi:10.2140/ant.2015.9.2167}. \href{https://arxiv.org/abs/1503.05121v3}{Corrected arXiv version}, 2022.
+\bibitem{OAI} OpenAI, \emph{Ordinary two-point correlations of multiplicative functions}, preprint, September 24, 2026. \href{https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf}{\textit{Pinned manuscript}}.
+\bibitem{SX} Contributors to \emph{goldbach-small-cofactor-asymptotic-lean}, vendored Lean proof of Siegel--Walfisz, revision \code{f815085bd882}, 2026. \href{https://github.com/sx349/goldbach-small-cofactor-asymptotic-lean/blob/f815085bd882047751d83ab8defa752b9bc86f86/Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/SiegelWalfisz.lean}{\textit{Pinned source and upstream credits}}.
+\bibitem{Tao} T. Tao, \emph{The logarithmically averaged Chowla and Elliott conjectures for two-point correlations}, Forum Math. Pi \textbf{4} (2016), e8. \href{https://arxiv.org/abs/1509.05422}{arXiv:1509.05422}.
+\bibitem{TT} T. Tao and J. Ter\"av\"ainen, \emph{Quantitative correlations and some problems on prime factors of consecutive integers}, preprint, 2025, revised April 25, 2026. \href{https://arxiv.org/abs/2512.01739v2}{arXiv:2512.01739v2}.
+\end{thebibliography}
+\end{document}
