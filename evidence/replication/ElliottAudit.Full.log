@@ -1,0 +1,40 @@
+ElliottAudit.binary_elliott_full :
+  ∃ A ≥ 1000, ∃ lam > 0, ∃ C > 0, ElliottAudit.MovingEstimates A lam C ∧ ElliottAudit.FixedEstimates A lam
+def ElliottAudit.MovingEstimates : ℝ → ℝ → ℝ → Prop :=
+fun A lam C =>
+  ∀ (X : ℝ),
+    3 ≤ X →
+      ∀ (f g : ℕ → ℂ),
+        AllScalesEPSElliott.ElliottMultiplicative f →
+          AllScalesEPSElliott.ElliottMultiplicative g →
+            ∀ (h l : ℕ) (b : ℤ),
+              have L := AllScalesEPSElliott.elliottScaleL A (1 / 40) f X;
+              1 ≤ h →
+                ↑h ≤ L ^ (1 / 100) →
+                  1 ≤ l →
+                    1 / X * ‖AllScalesEPSElliott.elliottProgressionSum f g X h l b‖ ≤
+                        C * AllScalesEPSElliott.elliottError A (1 / 40) lam f X ∧
+                      (↑l ≤ L ^ (lam / 4) →
+                          ↑l / X * ‖AllScalesEPSElliott.elliottProgressionSum f g X h l b‖ ≤
+                            C * AllScalesEPSElliott.elliottError A (1 / 40) (lam / 2) f X) ∧
+                        ∀ (σ : ℝ),
+                          0 ≤ σ →
+                            σ ≤ lam →
+                              ↑l ≤ L ^ σ →
+                                ↑l / X * ‖AllScalesEPSElliott.elliottProgressionSum f g X h l b‖ ≤
+                                  C * AllScalesEPSElliott.elliottError A (1 / 40) (lam - σ) f X
+def ElliottAudit.FixedEstimates : ℝ → ℝ → Prop :=
+fun A lam =>
+  ∀ (h l : ℕ),
+    1 ≤ h →
+      1 ≤ l →
+        ∃ K > 0,
+          ∀ (X : ℝ),
+            3 ≤ X →
+              ∀ (f g : ℕ → ℂ),
+                AllScalesEPSElliott.ElliottMultiplicative f →
+                  AllScalesEPSElliott.ElliottMultiplicative g →
+                    ∀ (b : ℤ),
+                      ↑l / X * ‖AllScalesEPSElliott.elliottProgressionSum f g X h l b‖ ≤
+                        K * AllScalesEPSElliott.elliottError A (1 / 40) (lam / 2) f X
+'ElliottAudit.binary_elliott_full' depends on axioms: [propext, Classical.choice, Quot.sound]
