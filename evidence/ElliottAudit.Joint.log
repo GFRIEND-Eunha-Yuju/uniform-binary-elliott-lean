@@ -1,0 +1,28 @@
+ElliottAudit.binary_elliott_joint :
+  ∃ A ≥ 1000,
+    ∃ lam > 0,
+      ∃ C > 0,
+        ∀ (X : ℝ),
+          3 ≤ X →
+            ∀ (f g : ℕ → ℂ),
+              AllScalesEPSElliott.ElliottMultiplicative f →
+                AllScalesEPSElliott.ElliottMultiplicative g →
+                  ∀ (h l : ℕ) (b : ℤ),
+                    have L := AllScalesEPSElliott.elliottScaleL A (1 / 40) f X;
+                    1 ≤ h →
+                      ↑h ≤ L ^ (1 / 100) →
+                        1 ≤ l →
+                          1 / X * ‖AllScalesEPSElliott.elliottProgressionSum f g X h l b‖ ≤
+                              C * AllScalesEPSElliott.elliottError A (1 / 40) lam f X ∧
+                            (↑l ≤ L ^ (lam / 4) →
+                              ↑l / X * ‖AllScalesEPSElliott.elliottProgressionSum f g X h l b‖ ≤
+                                C * AllScalesEPSElliott.elliottError A (1 / 40) (lam / 2) f X)
+'ElliottAudit.mrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElliottAudit.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllScalesEPSElliott.Community.proved_oai007_deleted_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllScalesEPSElliott.Community.proved_oai007_truncated_site_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ElliottAudit.binary_elliott_joint' depends on axioms: [propext, Classical.choice, Quot.sound]

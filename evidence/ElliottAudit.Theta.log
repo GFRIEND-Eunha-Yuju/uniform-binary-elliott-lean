@@ -1,0 +1,2 @@
+'LeanLab.PNTPort.PsiChi.siegelWalfisz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElliottAudit.theta' depends on axioms: [propext, Classical.choice, Quot.sound]

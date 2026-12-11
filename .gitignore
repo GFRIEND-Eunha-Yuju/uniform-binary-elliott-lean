@@ -1,0 +1,6 @@
+/.lake/
+/lean/AllScalesEPSElliott/
+/verification/
+/target.ndjson
+__pycache__/
+.DS_Store

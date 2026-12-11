@@ -1,0 +1,13 @@
+{
+  "export_file_path": "target.ndjson",
+  "num_threads": 12,
+  "nat_extension": true,
+  "string_extension": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "print_success_message": true
+}

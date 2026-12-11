@@ -1,0 +1,2475 @@
+{
+  "revisions": {
+    "elliott": {
+      "repository": "https://github.com/Visio-Vanitas/all-scales-eps-elliott",
+      "revision": "9c96d9e6c965f45ed619282d6a56b16301c3eaa8"
+    },
+    "community": {
+      "repository": "https://github.com/CGandGameEngineLearner/goldbach-proofs",
+      "revision": "2c3198ce6721003fdadeb4c36b0bcf45cbb7d38a"
+    },
+    "small-cofactor": {
+      "repository": "https://github.com/sx349/goldbach-small-cofactor-asymptotic-lean",
+      "revision": "f815085bd882047751d83ab8defa752b9bc86f86"
+    },
+    "global-goldbach": {
+      "repository": "https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture",
+      "revision": "e4aa0464dba2d3c313ac80a23d45e551191ef868"
+    },
+    "below-two": {
+      "repository": "https://github.com/Nero-17/goldbach-below-two",
+      "revision": "42aa1e5976dce65dc63631490c0f67958089c104"
+    },
+    "corpus-bootstrap": {
+      "repository": "https://github.com/lXiaoSel1/claude-skill-corpus-bootstrap",
+      "revision": "004fa7856438c2eeb967d606749f524b024bb27b"
+    }
+  },
+  "modules": {
+    "AllScalesEPSElliott.Applications.FixedBadPrimeSplit": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/FixedBadPrimeSplit.lean",
+      "sha256": "d3c0d04b0b4471b22921e7295e3b83e8c50ef7a0648acf6648a4fde6873f3dd4",
+      "git_path": "lean/AllScalesEPSElliott/Applications/FixedBadPrimeSplit.lean",
+      "git_blob": "49de18736bf273e93bdd753ac7fee43183df4618"
+    },
+    "AllScalesEPSElliott.Applications.Joint2DDyadicHelpers": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/Joint2DDyadicHelpers.lean",
+      "sha256": "1e5f70714b21ed7346e5ffe7c6166f6fe3535fcd7c9e711cc2ad2929d6576a90",
+      "git_path": "lean/AllScalesEPSElliott/Applications/Joint2DDyadicHelpers.lean",
+      "git_blob": "d4ce024faf9a8317001e1ec9d57b95a48aac57d2"
+    },
+    "AllScalesEPSElliott.Applications.Joint2DFourierCore": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/Joint2DFourierCore.lean",
+      "sha256": "3dce1e47aed279a04cdf4b3b5fccf0fa45b4ee9475f34df8d1b88d38dd82c4b8",
+      "git_path": "lean/AllScalesEPSElliott/Applications/Joint2DFourierCore.lean",
+      "git_blob": "f66dc199ba001ba3b55a90318abf40b8deaac82b"
+    },
+    "AllScalesEPSElliott.Applications.Joint2DModelBounds": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/Joint2DModelBounds.lean",
+      "sha256": "bab52e5fdbcccd2d2de9efdf9d4cf4c546a745d253640b3e2ffabcdf19f1b3f7",
+      "git_path": "lean/AllScalesEPSElliott/Applications/Joint2DModelBounds.lean",
+      "git_blob": "b8abcf2ab68754fbcb3b2e16a085208d9db0f0bb"
+    },
+    "AllScalesEPSElliott.Applications.Joint2DModelLLT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/Joint2DModelLLT.lean",
+      "sha256": "f5a4726397e9d3dac12a2aa1816bffd9b43d8edd08559b3755de3bc86edaf417",
+      "git_path": "lean/AllScalesEPSElliott/Applications/Joint2DModelLLT.lean",
+      "git_blob": "b66811cf192df2b8b6bb821419952cb70be283ba"
+    },
+    "AllScalesEPSElliott.Applications.Joint2DPrefixLLT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/Joint2DPrefixLLT.lean",
+      "sha256": "023340e30a709440b32afb77f6aa047aa3e0df7355a7fdffe688e162ebc6edce",
+      "git_path": "lean/AllScalesEPSElliott/Applications/Joint2DPrefixLLT.lean",
+      "git_blob": "af38aab5393a833c2ab9d406cd012ca6a229ce1d"
+    },
+    "AllScalesEPSElliott.Applications.Joint2DSmoothing": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/Joint2DSmoothing.lean",
+      "sha256": "6330e2ffb44a168590e383e33e3531d2075eb080181350c81e355bf2b26e251d",
+      "git_path": "lean/AllScalesEPSElliott/Applications/Joint2DSmoothing.lean",
+      "git_blob": "c55b4ad470d3e8a771c5eadf869d70b51434c13c"
+    },
+    "AllScalesEPSElliott.Applications.Joint2DUnsmoothing": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/Joint2DUnsmoothing.lean",
+      "sha256": "ec6f094476788b2989dcc60e1f7af436edb1fa99fb8ea8670149b870c857af7f",
+      "git_path": "lean/AllScalesEPSElliott/Applications/Joint2DUnsmoothing.lean",
+      "git_blob": "a9172d0576484eebad2a7ec360efa7bf6532dafe"
+    },
+    "AllScalesEPSElliott.Applications.MobiusSignHelpers": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/MobiusSignHelpers.lean",
+      "sha256": "fbf8ea277ca13aa76d56b61677c7aeb2967217cae4afaaf68261607675396529",
+      "git_path": "lean/AllScalesEPSElliott/Applications/MobiusSignHelpers.lean",
+      "git_blob": "cbe805926fb54eccd4640352478d99c69f6b80d5"
+    },
+    "AllScalesEPSElliott.Applications.MobiusSignPatterns": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/MobiusSignPatterns.lean",
+      "sha256": "9e1679b9ce54447f87d744f54c5aa655abb7fea5d29e438a654835a88a8d3394",
+      "git_path": "lean/AllScalesEPSElliott/Applications/MobiusSignPatterns.lean",
+      "git_blob": "eae11978233ba22bb9036cfc50c95fa885a23402"
+    },
+    "AllScalesEPSElliott.Applications.ModQFourierCore": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ModQFourierCore.lean",
+      "sha256": "6d715ccde7d3757bb3649d45bdf698fa4035a7d9609d2cbf2f60f48b1056b66f",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ModQFourierCore.lean",
+      "git_blob": "c605c28e56ecb9e9d0e2489524c6593d49caf765"
+    },
+    "AllScalesEPSElliott.Applications.PiltzConstant": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/PiltzConstant.lean",
+      "sha256": "f377055af47c14df3cbc8489d39a2f838e7c0a24b24c339d6a8a4963a10eb387",
+      "git_path": "lean/AllScalesEPSElliott/Applications/PiltzConstant.lean",
+      "git_blob": "288e72de99d8ee7eb9dcc7475ce5856ba1facd0a"
+    },
+    "AllScalesEPSElliott.Applications.PiltzDivisorCore": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/PiltzDivisorCore.lean",
+      "sha256": "1f95a57ab60e2e94cb0edd9415fbc77010b7ecfd12cdec133ad8575f4f77300d",
+      "git_path": "lean/AllScalesEPSElliott/Applications/PiltzDivisorCore.lean",
+      "git_blob": "17d186c54eaf02a7187e3c57b6a2cb0367fc86fa"
+    },
+    "AllScalesEPSElliott.Applications.PiltzDivisorEPS": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/PiltzDivisorEPS.lean",
+      "sha256": "73bc918f19bcf12cad2a0c97348de37c4f554e20b47230ccdf8b1ac5580fbf4b",
+      "git_path": "lean/AllScalesEPSElliott/Applications/PiltzDivisorEPS.lean",
+      "git_blob": "23735b6d0af6528c406b5ea7a4ad40dd49568227"
+    },
+    "AllScalesEPSElliott.Applications.PiltzModelTransfer": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/PiltzModelTransfer.lean",
+      "sha256": "0f1e923dc5de081d5a02a9a34ea76912be4cdf27385469095c97acdc0debcc15",
+      "git_path": "lean/AllScalesEPSElliott/Applications/PiltzModelTransfer.lean",
+      "git_blob": "be4d8c6dab21634e330840ac2e3506ec41a4bac9"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedBigOmegaDyadic": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedBigOmegaDyadic.lean",
+      "sha256": "d584172edcfcd40466dd6ef8982f3965bdcda9b7f1baad5a1e6f83b7bdf0aacb",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedBigOmegaDyadic.lean",
+      "git_blob": "f8245d2bc48ae70cd89e8489ce34f4166c225c3f"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedBigOmegaLLT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedBigOmegaLLT.lean",
+      "sha256": "756d0d0ef45258fdb02eaee94601886d6fc1d6a1f00194c5a9fd7548145d9e01",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedBigOmegaLLT.lean",
+      "git_blob": "fdaca13329b1538c5556a5a2dda15e8125fdff02"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedBigOmegaModel": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedBigOmegaModel.lean",
+      "sha256": "b63ab75e0c3327d26cea166f3f017e06ca4d5e1a34ccd4dd0ab5796d2beadd62",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedBigOmegaModel.lean",
+      "git_blob": "35efbee5d8ba9555558462a15b1064503858399f"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedBigOmegaProfileBound": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedBigOmegaProfileBound.lean",
+      "sha256": "2df3574f8f16a3cfa2ea78e0398b7b69ec94e62ec4b2fca181018dd1c2503d1e",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedBigOmegaProfileBound.lean",
+      "git_blob": "0039ab252de481a106e8cc2b50b0380d2954ed94"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedOmegaDyadic": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedOmegaDyadic.lean",
+      "sha256": "5794adf71108e6446fb36a09f232c1a50cfa8f968ca4efd9da366bbd8b0638d3",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedOmegaDyadic.lean",
+      "git_blob": "88260f3ce93afcf2493daaab75505616800c4314"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedOmegaHelpers": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedOmegaHelpers.lean",
+      "sha256": "70b03b9aaf79b44919321378233f790c36082e62787c7e28f7495256a6c2015e",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedOmegaHelpers.lean",
+      "git_blob": "ad4f758c622f8a405c6fdc8e5dbffd66e4ac4bd3"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedOmegaLLT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedOmegaLLT.lean",
+      "sha256": "6d459b5becad7f3a96bdc7e478e0d963b279accc548c946c47499d0fff760b78",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedOmegaLLT.lean",
+      "git_blob": "4d19833427f91557ac488f08c073e8da2d11149f"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedOmegaModel": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedOmegaModel.lean",
+      "sha256": "99993c4265186a6eb5d8a8a7804afc12e0efee2042c956237d8b7b1945dc68f7",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedOmegaModel.lean",
+      "git_blob": "b2e18065f26fd0af52c406b6145be9b16b04ff9d"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzCRT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzCRT.lean",
+      "sha256": "ffd820d26d1790d93e3e6edb7933aac7d5107b438e8320cfb9789c082f2e6fd9",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzCRT.lean",
+      "git_blob": "18f2b38167dd2001bddb0c71a6991135af9503c5"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzConstant": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzConstant.lean",
+      "sha256": "c61ac1d68b401edcf79138a2d4fdfb9aadcc751ab4edde2f792789b6edab8025",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzConstant.lean",
+      "git_blob": "3cac1bbcd4456e9a66466b4a0a39d8637ef18b2e"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzDeletion": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzDeletion.lean",
+      "sha256": "4548f6a245889914e8a88143c63b430d3dac264317897991a70a2ee9b36bc6c7",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzDeletion.lean",
+      "git_blob": "38d462f2dac21f9450dffad28ad006cec6df81dd"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzDivisorEPS": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzDivisorEPS.lean",
+      "sha256": "f04fd35060894ac58b40708264247d8339ea258d22039bfe62bd06929f4e239d",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzDivisorEPS.lean",
+      "git_blob": "fe13ce3c1070b86f0b68d2adc69d45604679d5bb"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzDyadic": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzDyadic.lean",
+      "sha256": "1fd499a07f4201ce477508ce5e77e27710568ba70642f3d614b68f4e6e197cee",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzDyadic.lean",
+      "git_blob": "a02b2259eefb8e99708861337b24eb4130f53a1f"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzPositivity": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzPositivity.lean",
+      "sha256": "c40c01ae2b4733b25edb9bb7ff60ec1071d4103f31d81c056c0644c9f138d3a3",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzPositivity.lean",
+      "git_blob": "00b6de01420dfa3048c4c1fc3bb92b09e9494d7c"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzPositivityHelpers": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzPositivityHelpers.lean",
+      "sha256": "5d7e300b7bc674f5ae0493999d7c775e58d8386d4875e17b6fd2383a9b05afa5",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzPositivityHelpers.lean",
+      "git_blob": "9e5558a98b01dab6b3fb7b86ac2ebc1c16b25b92"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzProfileBound": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzProfileBound.lean",
+      "sha256": "d46501ad32239c59e2639bf111a1a718cf646c96b4cd4ce46dc38dc615a74fae",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzProfileBound.lean",
+      "git_blob": "f37aee1dfdc6e2263160b266cecd981795b4ff89"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedPiltzTransfer": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedPiltzTransfer.lean",
+      "sha256": "8c95ec242b5750777ac979e9e09524cb06b2bf1d82cdafcac36ac05787927606",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedPiltzTransfer.lean",
+      "git_blob": "be5fe08c034c7083d6d5d2a5731e5a64aefb0e06"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedSmoothPairCRT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedSmoothPairCRT.lean",
+      "sha256": "f3573dfbbeb842dcd3f83ba22d9ea8af3957c6afb56f3fe6fd13e56d344842be",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedSmoothPairCRT.lean",
+      "git_blob": "c1a3e2bd968250d53fb53f99c9bdc759c8da85b2"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedSmoothPairSieve": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedSmoothPairSieve.lean",
+      "sha256": "45090796324054f6b0b8333f3b144e0c0906ade5f55fd8d4f95b13fbcc1b88f6",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedSmoothPairSieve.lean",
+      "git_blob": "2313a33e88a180e4a77ca6c1ab8f0c9fe577ea85"
+    },
+    "AllScalesEPSElliott.Applications.ShiftedSmoothPairTransfer": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/ShiftedSmoothPairTransfer.lean",
+      "sha256": "868d7641fae4b472213fbda09d38ea2a5fe503a21f47067d42c9e7af3343acd4",
+      "git_path": "lean/AllScalesEPSElliott/Applications/ShiftedSmoothPairTransfer.lean",
+      "git_blob": "66960864661cb6549d726fa02b04a1d7d8df5110"
+    },
+    "AllScalesEPSElliott.Applications.SignPatternsAndModQ": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/SignPatternsAndModQ.lean",
+      "sha256": "5a4c0d1ca32e6e7ae54fc5520619eeed6e597d62b67e7f5bf0b61ded97affaff",
+      "git_path": "lean/AllScalesEPSElliott/Applications/SignPatternsAndModQ.lean",
+      "git_blob": "c6e5b170730192f8c238e9b3a7ed6cdb432f7273"
+    },
+    "AllScalesEPSElliott.Applications.SquarefreePairs": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/SquarefreePairs.lean",
+      "sha256": "991c1cfd75425775792c627fc194880f1a2f97e30571008c8ad61749bb5d47f1",
+      "git_path": "lean/AllScalesEPSElliott/Applications/SquarefreePairs.lean",
+      "git_blob": "696cef84e9f174ad806a2456c91c712dc1019c55"
+    },
+    "AllScalesEPSElliott.Applications.SquarefreePairsPositivity": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/SquarefreePairsPositivity.lean",
+      "sha256": "336ccd87916e67e3fe76d6c93971eb5cf44f426a4b4f3fdefa5e37239f6b8357",
+      "git_path": "lean/AllScalesEPSElliott/Applications/SquarefreePairsPositivity.lean",
+      "git_blob": "35a07fb78b53e40f613823dc980447dfd9b8dec5"
+    },
+    "AllScalesEPSElliott.Applications.SquarefreePairsSeries": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Applications/SquarefreePairsSeries.lean",
+      "sha256": "cd84e9a5a8efe527a012e571e21bd449ab2d1623cee794798ef805badc7b043f",
+      "git_path": "lean/AllScalesEPSElliott/Applications/SquarefreePairsSeries.lean",
+      "git_blob": "9de66de67ad9dd7496929f21d62c42911beaa9c4"
+    },
+    "AllScalesEPSElliott.Assembly.AllScalesEPSMain": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Assembly/AllScalesEPSMain.lean",
+      "sha256": "5735d73967f1b7c7ca8f47b091e2ab2a4c200b22cd03234758ed1f7a5aa94858",
+      "git_path": "lean/AllScalesEPSElliott/Assembly/AllScalesEPSMain.lean",
+      "git_blob": "ea575be0c2f445a20268c6b3c0049a9d3b295340"
+    },
+    "AllScalesEPSElliott.Assembly.DyadicToPrefix": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Assembly/DyadicToPrefix.lean",
+      "sha256": "ff88fd41a6cc50e7ab28f37279e44255db77b17ab4dbd2c1af4e30c761dff7e2",
+      "git_path": "lean/AllScalesEPSElliott/Assembly/DyadicToPrefix.lean",
+      "git_blob": "7e29111068ce5a838d73d7689a48fc5b9db60570"
+    },
+    "AllScalesEPSElliott.Assembly.EmpiricalDyadicLLT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Assembly/EmpiricalDyadicLLT.lean",
+      "sha256": "586c77ad59bc91f912c2ca6ea3c099e47067998f911652bad28bea8d8fefac57",
+      "git_path": "lean/AllScalesEPSElliott/Assembly/EmpiricalDyadicLLT.lean",
+      "git_blob": "3d7b38a13372c69a5b149e234bde62bcffe1b826"
+    },
+    "AllScalesEPSElliott.Assembly.FourierAssembly": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Assembly/FourierAssembly.lean",
+      "sha256": "5f820f0e86484c89784ee651101ada6a806ba8006901721265ac5bada7e9986c",
+      "git_path": "lean/AllScalesEPSElliott/Assembly/FourierAssembly.lean",
+      "git_blob": "fbd8102cd08b4c6260af03585654594c83a186b0"
+    },
+    "AllScalesEPSElliott.Assembly.GaussianPrefix": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Assembly/GaussianPrefix.lean",
+      "sha256": "b208757fd72acb00f6511a5674d1d903d7868a256e27045e588db6843a5b5923",
+      "git_path": "lean/AllScalesEPSElliott/Assembly/GaussianPrefix.lean",
+      "git_blob": "8611cc5c566ddba9aa99a9c71b970522bde7cce3"
+    },
+    "AllScalesEPSElliott.Assembly.PrefixCounts": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Assembly/PrefixCounts.lean",
+      "sha256": "70f3cb29161ef89e4077498254a41172adf7fdedc5a815b1f05112468fcfdcfe",
+      "git_path": "lean/AllScalesEPSElliott/Assembly/PrefixCounts.lean",
+      "git_blob": "c674ec2958ccc968ceee07bc84d255c906ea7d6d"
+    },
+    "AllScalesEPSElliott.Assembly.PrefixLocalLimit": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Assembly/PrefixLocalLimit.lean",
+      "sha256": "b993c14bd286b2263fb185a3fc85acb4f871635656a5eb0db5400ff77218eaf9",
+      "git_path": "lean/AllScalesEPSElliott/Assembly/PrefixLocalLimit.lean",
+      "git_blob": "d5f43a6cc513e03f5a56c0227b7152fd72c8883f"
+    },
+    "AllScalesEPSElliott.Community.ClassicalPNTPrimeSumProof": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/ClassicalPNTPrimeSumProof.lean",
+      "sha256": "dabebc7b74471b8f629dce75739d4352ccd22167543d2e68812694e71ca8ca32",
+      "git_path": "lean/AllScalesEPSElliott/Community/ClassicalPNTPrimeSumProof.lean",
+      "git_blob": "9f9227701f370caa5f299ddf31a948cc689b102f"
+    },
+    "AllScalesEPSElliott.Community.DischargedInputs": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/DischargedInputs.lean",
+      "sha256": "fc36494c5c151062135e431f611fdb7a7999de74bf6ad53a9cb2351f79a98fc7",
+      "git_path": "lean/AllScalesEPSElliott/Community/DischargedInputs.lean",
+      "git_blob": "cc6bf76aeffd96e2d90e4ac93c7c87e12ead4680"
+    },
+    "AllScalesEPSElliott.Community.FundamentalSieveBridge": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/FundamentalSieveBridge.lean",
+      "sha256": "683ce1099c7283bddd0f9b36b5a0e644898c4b921ce5836e137bd38b15a0d3a5",
+      "git_path": "lean/AllScalesEPSElliott/Community/FundamentalSieveBridge.lean",
+      "git_blob": "f0819e3320c88271b7865da50e60aef077c48a92"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.AnalyticToolsSummationAbel": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/AnalyticToolsSummationAbel.lean",
+      "sha256": "f03adbb24163b20915ddf4591f169ea96fc4e39e16bd620ad57158f01a2b2f06",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/AnalyticToolsSummationAbel.lean",
+      "git_blob": "26b04102aaf87f109fc8a586a46f26bb58072d7f"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.AnalyticToolsSummationEulerMaclaurin": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/AnalyticToolsSummationEulerMaclaurin.lean",
+      "sha256": "6b22f22ac7e05d81b9e6cde5acffad2af598c28abd0086745f4df3a135f7ad3f",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/AnalyticToolsSummationEulerMaclaurin.lean",
+      "git_blob": "235993b77268e55621bd28ac55f9d60e1be0a67b"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.CanfieldErdosPomerance1983SmoothNumbersUniform": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/CanfieldErdosPomerance1983SmoothNumbersUniform.lean",
+      "sha256": "e243793f807f0dda82bace5f0875f854279067ff686ea2199543c27f862b8ef3",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/CanfieldErdosPomerance1983SmoothNumbersUniform.lean",
+      "git_blob": "d240159886f36a1c9b2c13f5e8f94f9670309cba"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope.lean",
+      "sha256": "7807c563d1dab4b3430805682aab981707523fd38e7911fc931c3cd4636203bd",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope.lean",
+      "git_blob": "d56887cd5585752aff6f78ff2ed33fd9b16c5a3c"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.Defs": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/Defs.lean",
+      "sha256": "1ca5d6571bc62fd5fe4120762877047f2afeb68163c23de0df13d8cd9c4c827f",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/Defs.lean",
+      "git_blob": "59c72b9a82d05f348c0a397815d9dca18c7a4f9d"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.DegBounds": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/DegBounds.lean",
+      "sha256": "0ef3db9da99c2d411b39f08fbafb683687effe4a8ce8b5e0cd3c3c4ae2775485",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/DegBounds.lean",
+      "git_blob": "d3f4e069413cf56c148606d438d14bbf010a5a28"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.DensBound": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/DensBound.lean",
+      "sha256": "9a7ffc8d6dd85c30c90d608e9628293d3811482ad6375dcf9dd1eb675cb3f801",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/DensBound.lean",
+      "git_blob": "84f1f620519391f64fe8b3bc78b70e5a0c0e2267"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.PrimeCosine": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/PrimeCosine.lean",
+      "sha256": "68703aae9fe5015c8329a9a7046fd4e6fcdbc5209d39932ecc6ffcbb3386b80c",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/PrimeCosine.lean",
+      "git_blob": "11ca4883cc8eb58b42eeb1800a55d57144d5851b"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007DeletedEnvelope.RareWalks": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/RareWalks.lean",
+      "sha256": "6704f9b0b370b9d6bac6e02403033c3ac871386f9fc74efeb4e54b046aa204c1",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007DeletedEnvelope/RareWalks.lean",
+      "git_blob": "e1119937b6f3570afe92f9e29c209eb988d8afc5"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.EpsOai007TruncatedSiteWeight": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007TruncatedSiteWeight.lean",
+      "sha256": "a0c5abcb53da6269fff1658c194980b56ea1df5e0ff990580b48e95bfd293dcd",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/EpsOai007TruncatedSiteWeight.lean",
+      "git_blob": "c7a0efbe38fb67def6a9a959b5424530ae9ffd53"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.KcOmegaFundamentalSieve": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/KcOmegaFundamentalSieve.lean",
+      "sha256": "f853439cac3500afd9922a49640f31933364d7cdec5847e0656a6d0d186ccf6b",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/KcOmegaFundamentalSieve.lean",
+      "git_blob": "84721f2a19b5baddbc3b1d92e2b90f5fbb53230f"
+    },
+    "AllScalesEPSElliott.Community.GoldbachProofs.PrimeDistributionChebyshev": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/GoldbachProofs/PrimeDistributionChebyshev.lean",
+      "sha256": "8b1a8d79830e9df841a5013372fe00afc8dd7b0e9fe11a194e9710f01ccec282",
+      "git_path": "lean/AllScalesEPSElliott/Community/GoldbachProofs/PrimeDistributionChebyshev.lean",
+      "git_blob": "2e52927efd7a30f0b8f382672d45fbaff9955d10"
+    },
+    "AllScalesEPSElliott.Community.HarvestAssembly": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/HarvestAssembly.lean",
+      "sha256": "8b981f20e0923015d4af1c231e0adec567feaa486edfde909ea5bd2affa4bfca",
+      "git_path": "lean/AllScalesEPSElliott/Community/HarvestAssembly.lean",
+      "git_blob": "d71a8cf35de06df3ab26c4de7336550af1798db8"
+    },
+    "AllScalesEPSElliott.Community.HarvestGlue": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/HarvestGlue.lean",
+      "sha256": "51c5364f07e7ea0bce578fbf8341b8a3d62b506276fd36974815180f3cddee96",
+      "git_path": "lean/AllScalesEPSElliott/Community/HarvestGlue.lean",
+      "git_blob": "a17a77ce859e6afe560b5505a2721dcba7e3665b"
+    },
+    "AllScalesEPSElliott.Community.HarvestStatements": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/HarvestStatements.lean",
+      "sha256": "be90bc424b8188c8401f4fa9cc11886c0335f4b15fba4b6952eb8aee41c985f4",
+      "git_path": "lean/AllScalesEPSElliott/Community/HarvestStatements.lean",
+      "git_blob": "c45dab13134baf377fa240c1196dbaf8fb1c3022"
+    },
+    "AllScalesEPSElliott.Community.MertensBridge": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/MertensBridge.lean",
+      "sha256": "d5c74260cbebd5ac5e0818350eedf454fa613a5c4e5c6416d556cd6e5315e694",
+      "git_path": "lean/AllScalesEPSElliott/Community/MertensBridge.lean",
+      "git_blob": "64ff152c9c78d0227393eb27f7928f0ac26f66d2"
+    },
+    "AllScalesEPSElliott.Community.Oai007CutAndSiteBridge": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/Oai007CutAndSiteBridge.lean",
+      "sha256": "53ed80bc61527f944460791d328a1dd2403f4683ec3532e96299c10c9e691240",
+      "git_path": "lean/AllScalesEPSElliott/Community/Oai007CutAndSiteBridge.lean",
+      "git_blob": "c4c40922931be83e72f8d2e1c12785622aed18fe"
+    },
+    "AllScalesEPSElliott.Community.SmoothNumberTailHelpers": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/SmoothNumberTailHelpers.lean",
+      "sha256": "096fcd6055f7711d321b46a8c81233ae364ac5b9ee24df288d40c6ea797b25b1",
+      "git_path": "lean/AllScalesEPSElliott/Community/SmoothNumberTailHelpers.lean",
+      "git_blob": "d22f2a0f87e6522bedf209842e801e2d328a2b64"
+    },
+    "AllScalesEPSElliott.Community.SmoothNumberTailProof": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/SmoothNumberTailProof.lean",
+      "sha256": "50c3cda73da3ff5b3017e85e543d37ceb9fcece7611a7309c65b0c5a366cba23",
+      "git_path": "lean/AllScalesEPSElliott/Community/SmoothNumberTailProof.lean",
+      "git_blob": "7e54b01193166ff2fe3ca21800162b1402d633c3"
+    },
+    "AllScalesEPSElliott.Community.SmoothNumberTailSieve": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Community/SmoothNumberTailSieve.lean",
+      "sha256": "afbe42eb49b0467e2dd0449a095e2ac61a907e06e946e20794164595c1e419f6",
+      "git_path": "lean/AllScalesEPSElliott/Community/SmoothNumberTailSieve.lean",
+      "git_blob": "38ff95efc487f8f1a4459829a9a26ea13211228f"
+    },
+    "AllScalesEPSElliott.Defs": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Defs.lean",
+      "sha256": "e45223810729d9640fe63a1d65e4ddb3d2c07f0e2ef8c360cf02d88613f4b7fb",
+      "git_path": "lean/AllScalesEPSElliott/Defs.lean",
+      "git_blob": "bcc883b2c65c00e90394db20e763f05209e66f94"
+    },
+    "AllScalesEPSElliott.DirectedSpectral.HermitianSplit": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/DirectedSpectral/HermitianSplit.lean",
+      "sha256": "e61eb9540784106032cbabe38646ddfa614e65d02b4c6a580f8571cb7ffa0140",
+      "git_path": "lean/AllScalesEPSElliott/DirectedSpectral/HermitianSplit.lean",
+      "git_blob": "3af3e6dbd4394ad9f60eb07e3ae2f01dc91b1ec1"
+    },
+    "AllScalesEPSElliott.DirectedSpectral.NoncommutingTransfer": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/DirectedSpectral/NoncommutingTransfer.lean",
+      "sha256": "bf22dbc088ab3388c808e60ce0a53ec2e7e0fbb7b058b5eb4c4b0705c256d1c4",
+      "git_path": "lean/AllScalesEPSElliott/DirectedSpectral/NoncommutingTransfer.lean",
+      "git_blob": "8a6789ed841825ac8f34ba748f4797ac9deac82c"
+    },
+    "AllScalesEPSElliott.DirectedSpectral.PaddingBackwardInduction": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/DirectedSpectral/PaddingBackwardInduction.lean",
+      "sha256": "068bdf733e27189e989543fb4838ffdfdec3d1c7dc5382a2238fa39cac753451",
+      "git_path": "lean/AllScalesEPSElliott/DirectedSpectral/PaddingBackwardInduction.lean",
+      "git_blob": "042fb645c727246ef7f76c571b42bc4c11f9cf3d"
+    },
+    "AllScalesEPSElliott.DirectedSpectral.TraceComparison": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/DirectedSpectral/TraceComparison.lean",
+      "sha256": "5e36dd4a7211e051e52a787199b63c9013535954f9385d17396d3612bf771944",
+      "git_path": "lean/AllScalesEPSElliott/DirectedSpectral/TraceComparison.lean",
+      "git_blob": "f42b0039eaa490747cd6312c9260235d1d41f206"
+    },
+    "AllScalesEPSElliott.DirectedSpectral.WeightedSchurAndBlocks": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/DirectedSpectral/WeightedSchurAndBlocks.lean",
+      "sha256": "2fd871775527628f7e71541df89f697c03ffe9e4ae473dad64e94b419d144863",
+      "git_path": "lean/AllScalesEPSElliott/DirectedSpectral/WeightedSchurAndBlocks.lean",
+      "git_blob": "b7ca0e8e6f0a0765282c889f875d940c14d23c4a"
+    },
+    "AllScalesEPSElliott.HighFrequency.CorrelationScales": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/CorrelationScales.lean",
+      "sha256": "cc1416804f90ee8d6845e4bdeca8abc2c981edbf0dbf495c02a695bc248f681e",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/CorrelationScales.lean",
+      "git_blob": "ec87cd831ac8d8fd66e97999c63fa74292482adf"
+    },
+    "AllScalesEPSElliott.HighFrequency.DyadicDistance": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/DyadicDistance.lean",
+      "sha256": "feba2e7b187218be0fb42dff6ab61e75f79e58de2209d34118c8b4473abac8b2",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/DyadicDistance.lean",
+      "git_blob": "0907cf27a9e51f86d1cf5047718729a3ddc92698"
+    },
+    "AllScalesEPSElliott.HighFrequency.PhaseDistanceBands": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/PhaseDistanceBands.lean",
+      "sha256": "98027f56c3c1d9a878687bc36ce15bdccbe765d4b49b692564e3dc578dca120a",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/PhaseDistanceBands.lean",
+      "git_blob": "3c246de53533ce91238987226851c1a9a40b4deb"
+    },
+    "AllScalesEPSElliott.HighFrequency.PhaseScaleBounds": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/PhaseScaleBounds.lean",
+      "sha256": "2de75fd5cc80fdc414bbb3c7c7f57cc6a8cc3991048658de01c3ac30cf66844e",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/PhaseScaleBounds.lean",
+      "git_blob": "0e3e933a78f5468c8c4f7f857e61b033fa54827d"
+    },
+    "AllScalesEPSElliott.HighFrequency.PrimeMassScales": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/PrimeMassScales.lean",
+      "sha256": "8ce1d16f5492066a8c6b07db44ecc4b609e7031933a047f9df2e192349778262",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/PrimeMassScales.lean",
+      "git_blob": "98043bb4e4e265bcecb0a8b5a9bcb69834355be8"
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughBoxCounts": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/RoughBoxCounts.lean",
+      "sha256": "00baaa21ed3d9c966655d2d74dfb1f1da2ae8af5634904770436e1214ed12a1b",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/RoughBoxCounts.lean",
+      "git_blob": "539cf2ad240ee41e2f5db5f6dcb0e63cbc6a366d"
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughBoxSieve": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/RoughBoxSieve.lean",
+      "sha256": "c316e027352a12f4b7f5c73b4ac8f1f0b195516e3170176603b80ef274f90118",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/RoughBoxSieve.lean",
+      "git_blob": "17a2c49891671b5a3ca1c3ca7ba4bc52021a38ef"
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughCenteringGrowingL": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/RoughCenteringGrowingL.lean",
+      "sha256": "d536a3b454baf1342fd4040c00c6c75a0055717c95550349b2e8909d9e177d5e",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/RoughCenteringGrowingL.lean",
+      "git_blob": "4645a1c5ca71d52df5dc07e1c96c02a6179c4b92"
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughEnergyScales": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/RoughEnergyScales.lean",
+      "sha256": "9590a1305e270819d2a585c0b008bd4081eb2ba210893a8a6abf19ffb894d217",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/RoughEnergyScales.lean",
+      "git_blob": "c364be3231caf87f7627fd6353350b9c7a41c2dc"
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughMRT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/RoughMRT.lean",
+      "sha256": "82132d197dbd4785d8564de9e7012cfd78ae20a310e49cd94d4247786a690c2c",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/RoughMRT.lean",
+      "git_blob": "2f626916aa7f3a184e2b65d92bb06b52b130d322"
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughMean": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/RoughMean.lean",
+      "sha256": "9b3593d8372f8646ad2f10fcfe739e9d541a14057117c8347b25ab065992c243",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/RoughMean.lean",
+      "git_blob": "45a5b56dffc1bc0674a41aacfb8841fc701d1065"
+    },
+    "AllScalesEPSElliott.HighFrequency.RoughShiftCorrelation": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/RoughShiftCorrelation.lean",
+      "sha256": "907111769bce8cc9e2acac2d723c0e916965d147b73e3dbf27017e7248f3cf29",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/RoughShiftCorrelation.lean",
+      "git_blob": "47baca8118f8ffb0f22a13fd4039224ee4cebea9"
+    },
+    "AllScalesEPSElliott.HighFrequency.ThreeRegimePhaseDistance": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/ThreeRegimePhaseDistance.lean",
+      "sha256": "70bcc21aa3cccc04493d6a90d44164bef07502d5dca8101548cec9bf3579327d",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/ThreeRegimePhaseDistance.lean",
+      "git_blob": "b2e3913bbd1c984ef68a878e9ad229fa83f90922"
+    },
+    "AllScalesEPSElliott.HighFrequency.UniformShortSums": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/HighFrequency/UniformShortSums.lean",
+      "sha256": "58af12453dbc3b800d741185410201ee2b91c48b1038da878cc9dc24cb5d0893",
+      "git_path": "lean/AllScalesEPSElliott/HighFrequency/UniformShortSums.lean",
+      "git_blob": "01ab77c58216f4d308108f16d4973ef4a01a7481"
+    },
+    "AllScalesEPSElliott.LiteratureInputs": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LiteratureInputs.lean",
+      "sha256": "c48c0dbb65d9ceb7e3d89adecba67bb5538e8270c1c31b6af382ba1a25a8cad7",
+      "git_path": "lean/AllScalesEPSElliott/LiteratureInputs.lean",
+      "git_blob": "244e43a353aec2ebc1693502faefea012cadca08"
+    },
+    "AllScalesEPSElliott.LowFrequency.ArithmeticBandTransfer": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/ArithmeticBandTransfer.lean",
+      "sha256": "fef4506e21224140fdde1651703f784e970f9b11a205a14e818479c358e1085f",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/ArithmeticBandTransfer.lean",
+      "git_blob": "59a25accff25bc2af6e2efde74cfecd3256ed502"
+    },
+    "AllScalesEPSElliott.LowFrequency.DyadicSmoothing": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/DyadicSmoothing.lean",
+      "sha256": "8dc93dd25ca18c7fa1a4a690b1fc245e23baebdbe05714a86040124b1caa843d",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/DyadicSmoothing.lean",
+      "git_blob": "b029b70287cd1b768ada465967812c4b9a9e9c91"
+    },
+    "AllScalesEPSElliott.LowFrequency.ExactSmoothCRT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/ExactSmoothCRT.lean",
+      "sha256": "8e6cd4e5f5db01f0274e8e9848a534583e4cd6340cb33a738b6ccba41499e264",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/ExactSmoothCRT.lean",
+      "git_blob": "43725577fd8b42de917e9746ee93b42828e27add"
+    },
+    "AllScalesEPSElliott.LowFrequency.FourierCutoffAndPoisson": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/FourierCutoffAndPoisson.lean",
+      "sha256": "6d42cb53a1c3958f60e6434c25f2e130e32cd6760852946d2a491ca9ae6bdfbd",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/FourierCutoffAndPoisson.lean",
+      "git_blob": "6a395cf80d67c4fbd12f3e3abe67fa27223032d9"
+    },
+    "AllScalesEPSElliott.LowFrequency.JumpEstimates": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/JumpEstimates.lean",
+      "sha256": "13c98859f2c31214b65857758a0f219e4926cb6ba1982e573d85a0b350fbc4f6",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/JumpEstimates.lean",
+      "git_blob": "374c73dd6ec61af40a03944df321b07eee1c0abd"
+    },
+    "AllScalesEPSElliott.LowFrequency.JumpModeMap": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/JumpModeMap.lean",
+      "sha256": "fc30cefc5eb00621a93fde67a89a9b51907394712e21ba0f8e883ff2aaf2589e",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/JumpModeMap.lean",
+      "git_blob": "5c3c64bf43d45286b0cb0c270ec030e3af03bd04"
+    },
+    "AllScalesEPSElliott.LowFrequency.LocalLimitTheorem": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/LocalLimitTheorem.lean",
+      "sha256": "87d1a9e3e0ea67fe887e0f0e4017be7120fb95e52c4416d66948325f84d07a04",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/LocalLimitTheorem.lean",
+      "git_blob": "63d0d483b7063edf7f146d97367fd75786708c64"
+    },
+    "AllScalesEPSElliott.LowFrequency.PrimeJumps": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/PrimeJumps.lean",
+      "sha256": "b05edb6be38d041264214dd2ceec87e59eac59e415ae48f1bf24ac3593ed77db",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/PrimeJumps.lean",
+      "git_blob": "72b6e76e59b2784fad5129567c817bb593cff899"
+    },
+    "AllScalesEPSElliott.LowFrequency.PrimeModelLocalLimit": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/PrimeModelLocalLimit.lean",
+      "sha256": "9bb5c37df42dd5dbcf9cc9fbe972d2dc73376728542bce68a672374ec34b52d9",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/PrimeModelLocalLimit.lean",
+      "git_blob": "e35baa94d80044cc690a4c7855882276cffe9b7b"
+    },
+    "AllScalesEPSElliott.LowFrequency.PrimeModelScales": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/PrimeModelScales.lean",
+      "sha256": "cb93ccf34a7f5ebbfe02a6dca9b7d390ab6dadb80b60d5b2baae9fc13310ef95",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/PrimeModelScales.lean",
+      "git_blob": "8f0469a60731797cf8ae1dd228c984a86d965eb9"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothDeletion": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothDeletion.lean",
+      "sha256": "74c4696c5ef349de5f5a3008feaf10e76fdbf2787cc4fb994df6b755bb989b4a",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothDeletion.lean",
+      "git_blob": "86a36e64bb0bd5c36fe5758d10c10b49b74a876c"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairAggregation": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothPairAggregation.lean",
+      "sha256": "0f1e47e8708dbd3d613bc5508ef39fb6c75a053b854a60734fa6e8ad3e69bb08",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairAggregation.lean",
+      "git_blob": "658f852630870cfb901e977f4dccfc9f6aee1d58"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieve": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothPairSieve.lean",
+      "sha256": "f5fce49cb5c01d601868d148342f5462163057e93808ceeec4b7c3d301606484",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieve.lean",
+      "git_blob": "4765da280be1d17f0567e68b6d63cfd6b5486a66"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveCRT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothPairSieveCRT.lean",
+      "sha256": "f908b157da20054b709deeeeb9dc93305e43a9dc550415ea6cec74f96ee9affe",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveCRT.lean",
+      "git_blob": "b6011745d54127a86ad090d00d1c49d5cfcf31fe"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveFactors": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothPairSieveFactors.lean",
+      "sha256": "20948a25c09c2b87088473bfad08c75c9b7f2fe4f0ee856078f5ed9cde73b815",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveFactors.lean",
+      "git_blob": "42df4a9885e5c54116393663e4a888dd0e378052"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveModel": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothPairSieveModel.lean",
+      "sha256": "9425eb5a83768af1d3c2afe3e8c9027d3aff76e137a8a165fb1be9a8317e1634",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveModel.lean",
+      "git_blob": "708d8afae6a162f5a18ebfebb81647fe9ddcc7e3"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveScales": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothPairSieveScales.lean",
+      "sha256": "9951f5db5db7ad0d762e40c9eda67a82d0ee416098963a7eb97207a52b6df5fc",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveScales.lean",
+      "git_blob": "f873cab259156b554a9d9d3ff80f0066f0443c84"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairSieveSquarefreeTail": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothPairSieveSquarefreeTail.lean",
+      "sha256": "c430ab5596e15e6a9bf56df993a02bb6588e5e19d496530184e5a79af427deaf",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairSieveSquarefreeTail.lean",
+      "git_blob": "08066b285ab549ff9be78b442f968953ac8a2d77"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothPairTestTransfer": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothPairTestTransfer.lean",
+      "sha256": "97466878492584bb239d984983dc286815dd80f361b44b32819cefd3f072dc5c",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothPairTestTransfer.lean",
+      "git_blob": "b4a737afcceb7077edc84ba514e64b56429058cd"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothedModel": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothedModel.lean",
+      "sha256": "6f39eb517929c5c382bd5f9487f113b78f6e33faf0b42eb6bb2f1a140e59539e",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothedModel.lean",
+      "git_blob": "5b3cabdf46ee3ca42bc3915505fc2a9429326998"
+    },
+    "AllScalesEPSElliott.LowFrequency.SmoothingKernel": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/SmoothingKernel.lean",
+      "sha256": "74f3342f8c1043a5eb443571c57466c7bd5372141385e80f76bd3d0de91cfdd1",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/SmoothingKernel.lean",
+      "git_blob": "432a374723481642ea5e956ffc4b8a1e0ccb6618"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticCRT": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticCRT.lean",
+      "sha256": "0584fd18c8a53b7a5d0e23de3fef04c56b69073cb95887ddcdce5b030b2b13fc",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticCRT.lean",
+      "git_blob": "28b632baa9751e59f419b6eec6eacd6225f38dbf"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticDyadic": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticDyadic.lean",
+      "sha256": "940d6e3a76e70b3b5470c476b60f9a8fd04b0c91add33a683bc5ebdf82558d2f",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticDyadic.lean",
+      "git_blob": "90d4589aab50a84cf66efa4fc6bd0f9373974fbf"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticJointLaw": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticJointLaw.lean",
+      "sha256": "1a9414e5020623a6e03a73d1746d1c8363d8a64f145cb4f8e6ccd6693fc67bba",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticJointLaw.lean",
+      "git_blob": "9c727c8e928c2d48fd53a51c7455455c2ba19857"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMoment": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticModelMoment.lean",
+      "sha256": "d8631059d1759ff25e6a70a13bc6777613aae203ab08873b6f2fa874105fd0ea",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelMoment.lean",
+      "git_blob": "f5281e216287459ee3e8b0ca71e1dfc921178f83"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentDivisor": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentDivisor.lean",
+      "sha256": "e540d347f33648c788d4113b62ea6606ae9f915a861fd47821f865e096ad8578",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentDivisor.lean",
+      "git_blob": "831cf11336ff386effc008a130ecf63268978a90"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentLocal": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentLocal.lean",
+      "sha256": "7d2ed60ec5eebc0da1255f03068da7a6487bfcf64c68e52226f35d8e8edfdb19",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentLocal.lean",
+      "git_blob": "5933b260c8629a2dbcd28928cc76237657719ef8"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelMomentRetained": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentRetained.lean",
+      "sha256": "b2314aa70fbfe26963836eed5c81f21efad4b3c44cc9d92df094b2ffcbbdd1dd",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelMomentRetained.lean",
+      "git_blob": "2a36fbaeea238553cff2462f3b3cb13b52ae3a3c"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticModelTail": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticModelTail.lean",
+      "sha256": "6a6883dca1873516ee8f3b316c44a997586b32221ca0463c16110da203d286a8",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticModelTail.lean",
+      "git_blob": "48848c910fe9fa02d2f8028078083d58364351d1"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticPhase": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticPhase.lean",
+      "sha256": "a8280ecf424af88a16560111130ca9046ad5bd367fef6f61236dd49e33a705cc",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticPhase.lean",
+      "git_blob": "ab098b4c634de260c3f1372f4f296a8ba2b0de27"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticPrefix": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticPrefix.lean",
+      "sha256": "babd381c9c151a6a2ffee074d40aae738bff2125e0ca612b2b5e6870862a0ef8",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticPrefix.lean",
+      "git_blob": "68564e8054b99a0bd64f086fc6203ceb15ac8a31"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticSmoothedCount": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticSmoothedCount.lean",
+      "sha256": "173fddb04c5f6033fc4271b60893d53ffc480be92fec37967c111397e314fe7b",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticSmoothedCount.lean",
+      "git_blob": "aece2eb1fdfbcde1617ff54849aa88db40247e43"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticSmoothing": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticSmoothing.lean",
+      "sha256": "561c0ee6674726e324fd4c9e8bff4e250a2c00acd423145fe08d3a7d057f55b2",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticSmoothing.lean",
+      "git_blob": "e33f8caca6d66b1b6cbb2187f6a0c60abcfdf8b5"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticTransfer": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticTransfer.lean",
+      "sha256": "554e750b05c2824932fd271ac6cf19999fd3e705242a6230919eddeeb3038a6c",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticTransfer.lean",
+      "git_blob": "143ddfbf5f3392f2b10a1f07d2da81fad4bcee59"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauArithmeticUnsmoothing": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauArithmeticUnsmoothing.lean",
+      "sha256": "bbadf6ddcfcc52d1a88c1ddaae1decc67b1ae86db8bac32c1399cb40acc249d5",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauArithmeticUnsmoothing.lean",
+      "git_blob": "ae9a18d9f824669045854781d3a1ce17a9691bf4"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauOddPartBounds": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauOddPartBounds.lean",
+      "sha256": "352d8535c693af00dc6416122393ade6beb3045b03fccbad9c8e4bbe675fc1f7",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauOddPartBounds.lean",
+      "git_blob": "218df8c02e7ec9cb2528cc0066fe701545e5cfeb"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauOddPartConstant": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauOddPartConstant.lean",
+      "sha256": "16b70b98bfa125971b2b169cde1ea7b3b0de40b9795b7c17e991fd8a53f63d66",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauOddPartConstant.lean",
+      "git_blob": "b6375ce5894339cf550a4da25c79327ae766a48b"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauOddPartTail": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauOddPartTail.lean",
+      "sha256": "0b02fad1382393c007159b628359e84a964017956c61bdc5a90b340771b0efbf",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauOddPartTail.lean",
+      "git_blob": "1de2f8a2ab18e40986533034a2ed4b23eedf42de"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauSmoothClassLaw": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauSmoothClassLaw.lean",
+      "sha256": "d1d789c1ad40b492a7c946a3d921de754da2eb2a4a95fbaaa8041a3a6c8ccb91",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauSmoothClassLaw.lean",
+      "git_blob": "faf8c8b032293c4b5e177419692b1c8115f5a218"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauSmoothClassSum": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauSmoothClassSum.lean",
+      "sha256": "0757ee050fcbeef777f73aaa3f9e1afbaf0e126dd7371f0466ded4b8467ff1de",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauSmoothClassSum.lean",
+      "git_blob": "c552ba019e3d87287dcce70232743896f798787c"
+    },
+    "AllScalesEPSElliott.LowFrequency.TauSmoothClasses": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/LowFrequency/TauSmoothClasses.lean",
+      "sha256": "84e397f5550c8faed9dd281ebbfee0b9fd7c62fbe558ab294cd510549fc7bfdd",
+      "git_path": "lean/AllScalesEPSElliott/LowFrequency/TauSmoothClasses.lean",
+      "git_blob": "c0c999eacbace766885c8b15557732942ba20be2"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ArithmeticGraph": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/ArithmeticGraph.lean",
+      "sha256": "21dc4659f1564c97e93073b36b32235f468c77b968c4db00e6d3994d6a5a7fd9",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/ArithmeticGraph.lean",
+      "git_blob": "56ff08dbbb080d3ac636bb2a55ebfa892a2d8f2b"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.BlockAverage": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/BlockAverage.lean",
+      "sha256": "f31299e8fece1bf69eca736d8226aceca294e1ce744dff94378138842d2cc699",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/BlockAverage.lean",
+      "git_blob": "8530871c71e340fa71f47f5782d04952b8f6de16"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.BlockCorrelation": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/BlockCorrelation.lean",
+      "sha256": "6c0ac37ec304f73e1d151faa59cf5e64483e42c7f68f028058aaae897f9813d0",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/BlockCorrelation.lean",
+      "git_blob": "e4d886509098b5d7d78df794515de3bf9bac40f6"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.BlockOverlap": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/BlockOverlap.lean",
+      "sha256": "d9f7841590563d59f498e4ca83c00bd2ad6fa05fac72ac3cd1b8539cc15a3ba6",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/BlockOverlap.lean",
+      "git_blob": "37dc2774115731daee8eb085fff97f51330640bc"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.CaseOne": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/CaseOne.lean",
+      "sha256": "bb3f1f08e275ea45c7391ea88bb6509bb3992ad6660bfa6571007ea8f501e38a",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/CaseOne.lean",
+      "git_blob": "eabd1e89a1c9dcd25de71fead8ed295f1cb63c7c"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.CaseOneProgression": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/CaseOneProgression.lean",
+      "sha256": "bc5a089fc22c637c3fa8f22d22b452e006705c3c36d727a12d3614a115387cd7",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/CaseOneProgression.lean",
+      "git_blob": "88bba45fbca79e46278cf995bf42dcbea9697f5f"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ChebyshevElementary": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/ChebyshevElementary.lean",
+      "sha256": "abc4c1db903cc99b049415a040d9a68f110dcd7a7477d4a89dd71e835afcbc59",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/ChebyshevElementary.lean",
+      "git_blob": "257c36449d2b10a4cff1227687c2af4be944ba4e"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ClosedIntervals": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/ClosedIntervals.lean",
+      "sha256": "8121be802c511cce0044856b8141209e20a33597f8edf7f2af10323ffd47ef08",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/ClosedIntervals.lean",
+      "git_blob": "54be2755e8beff6a50af045bc1d601f6c1e535e7"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.Corollaries": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/Corollaries.lean",
+      "sha256": "9e48ebca061ab356b690fc910129a1cd738aa16b049e12e11307c1b8c596004b",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/Corollaries.lean",
+      "git_blob": "f148dcbf106aa82403204ab1f0edcc42e06d48b1"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.DirectedGraphCorrelation": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/DirectedGraphCorrelation.lean",
+      "sha256": "6579d9455252b858f46b7196215ea877640c5da17fecdf331c1269475927dc94",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/DirectedGraphCorrelation.lean",
+      "git_blob": "6a68816a11a8c07af05ad555c998939159df57aa"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.DivisionBudget": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/DivisionBudget.lean",
+      "sha256": "6a6871f9b869ddce4ba0b83e0df8c0759dfe61447aa2bcc07052512256d3740c",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/DivisionBudget.lean",
+      "git_blob": "f7f1f8a03bbd2b15359d9ce71ac5737f41ecdf3e"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ElementaryMean": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/ElementaryMean.lean",
+      "sha256": "5335c3b92020277962fc9c251d814a379117539240697dbe6f85cbdbc7005388",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/ElementaryMean.lean",
+      "git_blob": "9757d6a5c6635bd7820ad6caab01e002afb78a0f"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ElementaryMeanEuler": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/ElementaryMeanEuler.lean",
+      "sha256": "629027e934d16bd87c82229974b6ab8f4a4d8b3f0a1d7a6b641d5b970223f45e",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/ElementaryMeanEuler.lean",
+      "git_blob": "137cf3a7829c8ce8464a03d08128fe1693d0e1da"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ElementaryMeanLog": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/ElementaryMeanLog.lean",
+      "sha256": "2d41a574eae098a0feec4a63138304a5316598ff322e5f553aca4262cb337e34",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/ElementaryMeanLog.lean",
+      "git_blob": "41e1e1d9c1efb76ba67df62abc64994cd7196aaa"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ElliottScale": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/ElliottScale.lean",
+      "sha256": "65b6847ce2296ab25e84d32c007cf3e5e66e2754d5bde578e2960bc5a4a33cac",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/ElliottScale.lean",
+      "git_blob": "23cc88f11150b0bf79b6480382eef83e329e0018"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.FixedRate": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/FixedRate.lean",
+      "sha256": "0eb825e5a4f73dcd4c42d9bfc6d26cdce64bbf893d403d53d06cb4cfb5fe4901",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/FixedRate.lean",
+      "git_blob": "332a885693c2ea175dfd0090fcd65dd2c19b63a1"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelection": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GoodBandSelection.lean",
+      "sha256": "49b71172c4d29606efb6b3b4358aa0e550a9cfc910334d2df12d6c3c35680a98",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelection.lean",
+      "git_blob": "1838dd2e0fae9602c7de08ff63be7ad1cd9104ed"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionGeometry": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionGeometry.lean",
+      "sha256": "511964365dc3dedfa5aa196fe59f75fbc72ec6af3db028b256e6b0e95e2fd70f",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionGeometry.lean",
+      "git_blob": "6f77575739678654ef33c493b9a2e27337a2c8e6"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionGraph": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionGraph.lean",
+      "sha256": "6bb206139e9b450cf5d2dc2f964d2e1c2951f8817495dd6e003e84afc515b891",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionGraph.lean",
+      "git_blob": "94037905d3f096a2634042c5fec3c3dc968a3fbb"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionPrimeSums": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionPrimeSums.lean",
+      "sha256": "1e4f463d27f6437c117750fc9c0d6cfa8b870899f700a8d6322cacdab4ce1d79",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionPrimeSums.lean",
+      "git_blob": "a4c71a4583c2bb5b1cea8c328a52d99d14247d72"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GoodBandSelectionSupply": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionSupply.lean",
+      "sha256": "588db6fb595ca8caf50de16c91bb78885844b9ae170106db34d70bbe3edaefc2",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GoodBandSelectionSupply.lean",
+      "git_blob": "c599f6a7adbaa7a74d23af37535162b65ccf7b7e"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphCompression": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GraphCompression.lean",
+      "sha256": "058720184d4b05195acef1c2bf33bb64fcf2a4b1832f3ca3a51f1e996891a228",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphCompression.lean",
+      "git_blob": "0ce13d9379c5fa65e0ed1a304d70a6f18ae5b114"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRows": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GraphRows.lean",
+      "sha256": "8042ed7ccf42d2b34b4390ff5e4a0cbd4059d59eef2f51056b782e70378c3ea0",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRows.lean",
+      "git_blob": "51e9f5c5d4cc910a680039ed2b40a05153be6499"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRowsDegree": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GraphRowsDegree.lean",
+      "sha256": "df5362285a1662271bf35717f7443057706ae5a86dfc9f9b8126d778b766fe84",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRowsDegree.lean",
+      "git_blob": "1ece58d1dd5ce6b07ed398d81f1631df5ba98c88"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRowsEdges": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GraphRowsEdges.lean",
+      "sha256": "633162ae966aec3c925514268a36636365f30ea5eaef80c8b318ad3ae907d9b4",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRowsEdges.lean",
+      "git_blob": "3a9e4395d959b08c11204e0c3f5acc478557c774"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRowsPadding": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GraphRowsPadding.lean",
+      "sha256": "b0467886a789d8064028f9b341f94bc4774a8e25750c3d497fe7ba4217596e22",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRowsPadding.lean",
+      "git_blob": "e5ca7eb37226cedd82437faa11400aec0442d1ad"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphRowsPrefix": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GraphRowsPrefix.lean",
+      "sha256": "c7c04c915c2c1d19335658757ab40d4f78066d059d9c0b0de63ef7f7812fd6b5",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphRowsPrefix.lean",
+      "git_blob": "0e7cfcde2cf312393833c90a4d9bd823a820610b"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.GraphTesting": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/GraphTesting.lean",
+      "sha256": "1d6a121a41cb8431543840c45d61d91bea052c35f15cbf76d815fdd326082745",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/GraphTesting.lean",
+      "git_blob": "5e80cc645c06de9087d7e900e0d5cf788eaf2114"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.IntervalCorollary": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/IntervalCorollary.lean",
+      "sha256": "1e00a55fc0ac2256c722037af49ef6b93e87ae12f609ee7a1455e510c9a8e8a6",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/IntervalCorollary.lean",
+      "git_blob": "df3fb10be62b6767ec925e8173f292c0aea7e8f9"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.IntervalPhaseDecay": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/IntervalPhaseDecay.lean",
+      "sha256": "85969f6e475fc8c8154717fdd838c33b236cd0c3516791fa398591a3ebe25bff",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/IntervalPhaseDecay.lean",
+      "git_blob": "ef9983f629fc8b50cdee2f9cf04c5162ae7d606f"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.InverseRate": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/InverseRate.lean",
+      "sha256": "546215b889a91c8929803b301c534a6128703f7331ec813d1325db3bdf51c04b",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/InverseRate.lean",
+      "git_blob": "078dfa34223767b059b1e4bcfd212b1014d597a1"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MainTheorem": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MainTheorem.lean",
+      "sha256": "556f8ad4d793341711a1d3cfd1843d872b162a69bac16d9937dd876e9014bf9b",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MainTheorem.lean",
+      "git_blob": "7069f1581763c384e1fb45bb37ea49002816a1f0"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MatrixTransfer": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MatrixTransfer.lean",
+      "sha256": "c3d0668a5be6babe5bc83fc90c5e0b8b2dc04fec0310e406d43a0a4aa5b54fc4",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MatrixTransfer.lean",
+      "git_blob": "d80beca500dd474381c9d39e29aea7fa22adce1e"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MixedLiouvilleMobius": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MixedLiouvilleMobius.lean",
+      "sha256": "ed831af7c5650ce6268b769a9a0fa0c9c669a37ef60db1da725b117492071b10",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MixedLiouvilleMobius.lean",
+      "git_blob": "b2e0d50cb9369a927a81271a8aa41fc7bbc623db"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringAndDivision": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MovingCenteringAndDivision.lean",
+      "sha256": "e3da167a759a1025eacb54d0fb42584adddcc5174c2dd64b2252ba3c238fa6eb",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringAndDivision.lean",
+      "git_blob": "e6c87b51477d656c9e98cd17dd8040902a24f874"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringError": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MovingCenteringError.lean",
+      "sha256": "1ae2ed5b971a2324bb6f12bf8a5bbbaa301ff1436a7cb3fa9474cfffa6ea0194",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringError.lean",
+      "git_blob": "b891a6829129a6e5003ff02c430e3d9bd7bb21c1"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringExpansion": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MovingCenteringExpansion.lean",
+      "sha256": "a7251345a6414f3dd87aace8f6d30a3b841dab9492e0360e9bb7053859333408",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringExpansion.lean",
+      "git_blob": "04bf750748b9b218669484b2319736bd7ea1a482"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringFibers": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MovingCenteringFibers.lean",
+      "sha256": "7afdf3e9a4138965ea2c5327f966c5de4f156e67d03f84192548677bd1dfeb2a",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringFibers.lean",
+      "git_blob": "ed6b74d1896654e12275b75f4929c2296bb990aa"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringFull": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MovingCenteringFull.lean",
+      "sha256": "2402aae778c1e8d51bbe1fa51e29d14dbcadabe188c7adab5e1b675e2a85ca43",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringFull.lean",
+      "git_blob": "7aa26d4fe22eb9aa4812ec74b94f384269f92a3e"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringGeometry": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MovingCenteringGeometry.lean",
+      "sha256": "de570bf49e7deb1d353a74a2c91c5754d53172f42721fa44316372dc8dedb341",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringGeometry.lean",
+      "git_blob": "2460cdb3781ba9054f01193388af18125b446aa1"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringPartial": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MovingCenteringPartial.lean",
+      "sha256": "c97073ebec8c01744ae7b750e843c30cb3abd3f06e2523689caf0530e1ffc99d",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringPartial.lean",
+      "git_blob": "763b6ec81444bdc585398f29af85e5a7942b639b"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.MovingCenteringTerms": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/MovingCenteringTerms.lean",
+      "sha256": "75593e93cb4fab8f89c7485d3d38b26db96bebffb2ee62b7c2d839f5ee149a74",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/MovingCenteringTerms.lean",
+      "git_blob": "e997a8a5ee4e4589f6a838c360e27cd92c7230a9"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.ProgressionBounds": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/ProgressionBounds.lean",
+      "sha256": "931de1137bcc3d805e4183f3bdb7da5a873128d0c97d6900ec428a9765913458",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/ProgressionBounds.lean",
+      "git_blob": "4501213856829c939e0537439b33a60dd0b32077"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.RateAssembly": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/RateAssembly.lean",
+      "sha256": "d523dd505bae100d79e107d1e457d34c08545929eb5bdf087b9742fdba039167",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/RateAssembly.lean",
+      "git_blob": "55aeb7901e02b98cc3c24e2353844eb45898757a"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.RoughMRTScale": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/RoughMRTScale.lean",
+      "sha256": "9cb791ec5e73c5d5b6f04bb85c18351f7529eb2dac90b1e7ee1010133dd3c864",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/RoughMRTScale.lean",
+      "git_blob": "3316bbdd58fe3ac42fd77db9e4139d1d64d31ed3"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.RoughMovingCorrelation": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/RoughMovingCorrelation.lean",
+      "sha256": "3a3736fd19a0ec19b1b65c9993f1cabe5f5e8a1ed284647b3738189ee1aa6c41",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/RoughMovingCorrelation.lean",
+      "git_blob": "06e5a13823a93fd428dbea86abc8fa2e468d88bc"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.RoughNumberElliott": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/RoughNumberElliott.lean",
+      "sha256": "bacd1d8e0b23304356b3a342de0c4cbcf8da7bfe12d6d1759f693541635bf1c6",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/RoughNumberElliott.lean",
+      "git_blob": "714df0c90739fcf33671a1f26d9a427e6402a08b"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SignZeroAndDefect": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SignZeroAndDefect.lean",
+      "sha256": "73a40a2aa7e0a02676ca4737ceba7b591c2d5b7a5b89c1d39061b0fecd079176",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SignZeroAndDefect.lean",
+      "git_blob": "9591ca8eb5171acc97dc721b711cd91351a9edd5"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SmallDefectRate": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SmallDefectRate.lean",
+      "sha256": "eb6aa5ca68a92cf5b7fddf7e35673da9dfa1a9993782126e348bacc06ba7b2ef",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SmallDefectRate.lean",
+      "git_blob": "5428f252966f34e8d862300abe3d6cfe07123a49"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SpectralBin": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SpectralBin.lean",
+      "sha256": "171bf7916b18ccae2d115c4929e86a436db12e683988f4568d12734af1de3d70",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SpectralBin.lean",
+      "git_blob": "148600123a6db9b7d291419cd5f2156cca538016"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SpectralCorrelation": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SpectralCorrelation.lean",
+      "sha256": "324239ac726344c3561467504d0cb5928df2d4ddfe5b6eadde7c24e33d9aad22",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SpectralCorrelation.lean",
+      "git_blob": "0232518e39dc516013ca95759f679f3a6350a024"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SpectralScales": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SpectralScales.lean",
+      "sha256": "f6e795e283a75b9ae0cbafc1004f55e8d38299fbac615ec70d4a49cbb22ad2ce",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SpectralScales.lean",
+      "git_blob": "9b15e3fc9a9c8d72d4c61bfb42d96ed66c3177a2"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SpectralSumScale": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SpectralSumScale.lean",
+      "sha256": "2a4ed7551cf6da093a5a800295cea34dce3b0694f6e32d61178065d5a56bc254",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SpectralSumScale.lean",
+      "git_blob": "4e426fe58f8d871a0c964561b579ff162673ce38"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.StageOneHighFrequency": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/StageOneHighFrequency.lean",
+      "sha256": "38ed6cc33b8468f396d731545925ab5253a3108208a23b0f87a6b33b59206e09",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/StageOneHighFrequency.lean",
+      "git_blob": "c56aa81a10e32573c0fea455fb874b1519d3289e"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SymmetricCentering": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SymmetricCentering.lean",
+      "sha256": "fcc8015c7d6e6b129faf1e444c7d6ef311ee3f58f1f518b480f7f7a9a9fe3b7d",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SymmetricCentering.lean",
+      "git_blob": "ed27fa47f5aac2b7fd599875ed7411c11ea802c6"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SymmetricElliott": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SymmetricElliott.lean",
+      "sha256": "9617214c501de1a60a3e9e7195174be9e325c432363e2fd220915a25413fa249",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SymmetricElliott.lean",
+      "git_blob": "1b0d87aff556e1feae3839ccfc65bd69889d9bde"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.SymmetricRoughShift": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/SymmetricRoughShift.lean",
+      "sha256": "f954c917732932d81277033be11470caa68babc94314948dfb1963b07603a1ae",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/SymmetricRoughShift.lean",
+      "git_blob": "c79344bed577edfff62df363a0c2768b937ab948"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMass": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMass.lean",
+      "sha256": "ded938932848af81496b3ce8fc52b389cb35828dd34ea85e3004bc92490c1e7b",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMass.lean",
+      "git_blob": "f2e047e66a8ce486464c31f3fe11da97d1df0f07"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassDivisors": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassDivisors.lean",
+      "sha256": "e26c6137b12ccbd6476115b4af679142ef77fc7ad9fb0538fd2d8ad4fb284690",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassDivisors.lean",
+      "git_blob": "8566f09891f4e4ebab4457fa00d2334cd4788d3d"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassGraph": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassGraph.lean",
+      "sha256": "f6cf73727e3368b3861358e8742d0ea417b07edd3a9bc10fe9564334560bcb17",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassGraph.lean",
+      "git_blob": "f90d56e12eb2c4f57230823a22273076e8c18403"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassLabels": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassLabels.lean",
+      "sha256": "433d0507aebd978153eaf927ce297d4dd31f1ee00432b0f5a931aa51692b60e1",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassLabels.lean",
+      "git_blob": "239ec9944c5db51e2b798499c9813836b074f929"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.TiltedEffectiveMassSupply": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassSupply.lean",
+      "sha256": "8d49fcdb4f53c1b468cb8a6e6c8f2e83a196b2d12b7d88983bdd795b55938999",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/TiltedEffectiveMassSupply.lean",
+      "git_blob": "69cfc2333a102241b96cc46418dcddcb79c8b6d0"
+    },
+    "AllScalesEPSElliott.Stage2Elliott.UniformRate": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/Stage2Elliott/UniformRate.lean",
+      "sha256": "4467016891b688380484ed47e11d2b6e4649c09568589d4b4dc7059499622587",
+      "git_path": "lean/AllScalesEPSElliott/Stage2Elliott/UniformRate.lean",
+      "git_blob": "d78049fa417ddf036c5224bb52cd32c79f9284d1"
+    },
+    "AllScalesEPSElliott.TruncatedPadding.MassRetention": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/TruncatedPadding/MassRetention.lean",
+      "sha256": "8fb0feeb402244b64688037b794e77c2835cdbc928a42ecad2de2dfe32897582",
+      "git_path": "lean/AllScalesEPSElliott/TruncatedPadding/MassRetention.lean",
+      "git_blob": "31c9f767e333f68294c76059103703c9b8e3e691"
+    },
+    "AllScalesEPSElliott.TruncatedPadding.NonCoprimeError": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/TruncatedPadding/NonCoprimeError.lean",
+      "sha256": "329d34b5a493f2d01a16c5927b5ae0d4bbb5907bb6710d8f0ed139fec897178b",
+      "git_path": "lean/AllScalesEPSElliott/TruncatedPadding/NonCoprimeError.lean",
+      "git_blob": "a4119fa40e0176258ba4bfe880f36ac08efd2675"
+    },
+    "AllScalesEPSElliott.TruncatedPadding.PrimeBands": {
+      "source": "elliott",
+      "path": "AllScalesEPSElliott/TruncatedPadding/PrimeBands.lean",
+      "sha256": "a59326be9940ad8a390db32be7aed97cb76a9547d6854b53f21e81adb2d373f5",
+      "git_path": "lean/AllScalesEPSElliott/TruncatedPadding/PrimeBands.lean",
+      "git_blob": "d733f4824e19a95aa4ec0287a071c962c31a3a8b"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential.lean",
+      "sha256": "33da941fecb8025f7c2d4f415823f434773e3a32d3039bbbfadccb9564ee5e3c",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential.lean",
+      "git_blob": "f6a62d43f94cc72567f88f5e25f6024d76494bcf"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P001": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P001.lean",
+      "sha256": "cb40202a23c10eb1c84f4fc25bca5a9240d4d71ec0709c0ac4392b24f6dda1ee",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P001.lean",
+      "git_blob": "7187d07285255f464fd9bbf169793ebb3cd3f8e1"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P002": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P002.lean",
+      "sha256": "1cea2774c7335065d46bdc610f5d689583380df02aa628cf3e1b0366727237fd",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P002.lean",
+      "git_blob": "d296119b7c8ac70d761ef6dd8344d2d12530884e"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P003": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P003.lean",
+      "sha256": "75eee35691796463b3308ce7d5f2f3d04437b9ecb241b4c62bb928c42d9c6076",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P003.lean",
+      "git_blob": "588ae9b79a60deba3a16410609ae45cea9cf9097"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P004": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P004.lean",
+      "sha256": "d6a5403dda5a5159816d3a383025502e495ea98a382925e4eb2346fa9a9e7ba7",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P004.lean",
+      "git_blob": "e683a36f916585e614244f12f601977d9533182f"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P005": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P005.lean",
+      "sha256": "96c2fd4c0c4c4161e233640888cc73d00e5c2c6995dbd9cd48b1a787e09eb5b7",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P005.lean",
+      "git_blob": "d631ac59c4532b08b6dbc07e9ed0805cb88b7b02"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P006": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P006.lean",
+      "sha256": "3126b3431abd8c0d727abd60de44dbbabd9737e083df9f7637ee4178b4f9c790",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P006.lean",
+      "git_blob": "e7e289f50e9ce0534e5f8a47839b3d78d7b2038b"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P007": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P007.lean",
+      "sha256": "cb79a20129d8cceeb42efc795fa6d9e149b217943b0c06772a0820d8dc7ce161",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P007.lean",
+      "git_blob": "5adad0d19ea6b3049b20e97febf043edefd23ff7"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P008": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P008.lean",
+      "sha256": "26777cfa439c3b08f10e460d185dd28e023d9dc12669a8cc352588ffff4fd50b",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P008.lean",
+      "git_blob": "099572fb03b1d8be9116f4c05a32e9f3d8dffff7"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P009": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P009.lean",
+      "sha256": "4c80bbcb76e457e8c67bcdc2608de2cfef70b1f87067b5a58a40e042de3ea533",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P009.lean",
+      "git_blob": "0ea2a5d187d29534ad314ab27feba807b021a2d0"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P010": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P010.lean",
+      "sha256": "db1cc0efd88bab0b4a5cd82d94117f51ca9feb3b8b2efca072e82534cbc28808",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P010.lean",
+      "git_blob": "dfbfec94e18bba7a935bffbb589e4eb800c19e3e"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P011": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P011.lean",
+      "sha256": "ec8caa5f00fd97f279630dad6f69735c09d6ea376b2e997c34a9794831eac6ae",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P011.lean",
+      "git_blob": "6d9e891f1fc0fdd520650c1991e6aef7fcc4b678"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P012": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P012.lean",
+      "sha256": "ed20f7f3d731272d085b85faa5869abda8d15fb8fd84f306f2975b143705dad4",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P012.lean",
+      "git_blob": "eaa07c3be6e2580617605a6bc8c50c87cfadf973"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P013": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P013.lean",
+      "sha256": "2c5b4aa0e937b38a0108e429d5c25115816bdf076259fca607af400c35619562",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P013.lean",
+      "git_blob": "ddd131a11e78ed1fd3fa3c2172fcee29ed278bdc"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P014": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P014.lean",
+      "sha256": "49f4f1d89ed9c331d7d8df5fcb42b8425d174f4d837e12f77ff975ff2e19a94a",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P014.lean",
+      "git_blob": "2f38e258033b5f1a7f4917e7cf59d3b3c6fea804"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P015": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P015.lean",
+      "sha256": "a9412755e957bc4e378b14e8c5c8e6ed8df599b86168b53be1c10496100549d5",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P015.lean",
+      "git_blob": "f29ad30c1e6dfa6d6045b62ef3dc6e0ff62a4059"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P016": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P016.lean",
+      "sha256": "44d3a3d0d33e1a2aeb768094ca811dba5f4e954267450e3ba5579a8c133bef8b",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P016.lean",
+      "git_blob": "39ab8f3fd3f42d36baa5999cd48117cdb1b39b7f"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P017": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P017.lean",
+      "sha256": "8376c910ff5a4c2400179a1a587b84f16ec59394e6b2fee8fcc1a3a30737bbab",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P017.lean",
+      "git_blob": "4c0533ad6306b0a5f2d778eb8906bbfc36a5ce99"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P018": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P018.lean",
+      "sha256": "1822f5a343dd478de60e79c98f72931a06b4feb8d2e86f47f3d3a46c0233cb3a",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P018.lean",
+      "git_blob": "6c89619d4ad360a4780d387199ccc9f985190cc6"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P019": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P019.lean",
+      "sha256": "ed672cf0b3e28be4804794622fd291b6f9474b70f0d92e67c7da4763a9c93c7a",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P019.lean",
+      "git_blob": "0d490fbbc170d8bfc11d997043560e3d967d8384"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P020": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P020.lean",
+      "sha256": "b91ad0dd6248001bb9b77a41238afef258cd526b0c849383f6d996406f69ce6e",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P020.lean",
+      "git_blob": "a05c16b5b130acd403516b955b48f09b16bf2515"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P021": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P021.lean",
+      "sha256": "7b29aa7531bbfc2fc35e747a33290e4d11071eebe4f21043a5536f89a11568bc",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P021.lean",
+      "git_blob": "2c3c5611a4741b48ed944298f7335df701e0b580"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P022": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P022.lean",
+      "sha256": "eb13ae780ce4f9144eb75ff75c5dca02e05bd6bb9e8155a5f713c5f99c7982d3",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P022.lean",
+      "git_blob": "e7d402b62afa5b7b613513192ff22e7ee7224e30"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P023": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P023.lean",
+      "sha256": "fb0764e0dd9809a248d4e2b107c841392934dc76ddf75f94f027a58cda39f868",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P023.lean",
+      "git_blob": "e47c427479d4b0a1e3f734bad0eb8cb1151b070b"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P024": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P024.lean",
+      "sha256": "6ceb941d7cebd82305827571509f7e3916c9a928034534d75c017542b9f8e1a3",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P024.lean",
+      "git_blob": "38c06e120d80c74ea719e2bcbcf76aebd98955cb"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P025": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P025.lean",
+      "sha256": "1363cf4f176a72932235ef77d379eb951b39f6e25f71d38eca830e67c8f043a9",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P025.lean",
+      "git_blob": "471b78bacb6338a26f2755e4ab22df065bc57363"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P026": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P026.lean",
+      "sha256": "8f548950cc8a35b718a41300bf04841e6ddd3672cea373e3b0e5a601952efa80",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P026.lean",
+      "git_blob": "7bd25ac02ed09dce9ea416a804f66771ab6e0ec9"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P027": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P027.lean",
+      "sha256": "c077a5aeb5ba6a916674aca1335d8b4ed0524ed4626b95530546dc8084e9ae81",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P027.lean",
+      "git_blob": "328e17c92898f9e08e2216a318fa0f6702b26a74"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P028": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P028.lean",
+      "sha256": "e849bcfab8d375408cbd7c826939081d3367d6a90cd1735d17801627681a7514",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P028.lean",
+      "git_blob": "87b076bf1c8e01372ba8198c24012c00246abb39"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P029": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P029.lean",
+      "sha256": "73c5c4281ce5d26c244cd5a82625bcf9685b815c257b162e3440608f277e0d5d",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P029.lean",
+      "git_blob": "d30ff268abeb227841d6b20c958c895fe4d1ff59"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P030": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P030.lean",
+      "sha256": "baf8bc7f0dbd37e9e26abd851d3a145c442cbe996e0f9091dca2be39ddab7a0c",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P030.lean",
+      "git_blob": "1972765dbb459666ebcb33bf99c3e8d133b1f415"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P031": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P031.lean",
+      "sha256": "ccf2cc21b71ae91e5ae171b80bd840f38219312d54b8dddf75b4da811a2bfbc8",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P031.lean",
+      "git_blob": "16099b6ffc88bdcfac7a546c966aaf78616d39f6"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P032": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P032.lean",
+      "sha256": "900aa4b13ec3d7aafcdb4bac18a95d65d0f105e08dcb81208996f62d111fa203",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P032.lean",
+      "git_blob": "f797d073504916dc2b8b44ad8c291d9d4622a0b1"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P033": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P033.lean",
+      "sha256": "83d297f31bf168b5cb2dcb0ca1c82c8a54b4eb252531e6204f682d8fedaf6ece",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P033.lean",
+      "git_blob": "8eb9b3a1c559a21dba746e1cb06c0c0ef9f157fc"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P034": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P034.lean",
+      "sha256": "d80b982313404b2f4cfd58499aed0950a6dcbf271174468d2703c546c6970470",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P034.lean",
+      "git_blob": "42019b94283f1159cde5a64188120b56b515ed2a"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P035": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P035.lean",
+      "sha256": "e1d5e9d20afa1525ac15c894da60f897ac3ae14b7e2c1ecac90b68493339a732",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P035.lean",
+      "git_blob": "099d15149bd897290477aaa73ace1b251c3efe10"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P036": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P036.lean",
+      "sha256": "52b4fdb8004e27c8a01ec4f1635608c4e3955bfeef5d4ec3cca6f45c2d86a4d4",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P036.lean",
+      "git_blob": "ca63a4b4e1a0f627451cddc9f39dd8ef81c61830"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P037": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P037.lean",
+      "sha256": "5b8e38a9ca7a184cc3087374163d2f582c7fd479d30133051d197cbe7a2dddc7",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P037.lean",
+      "git_blob": "670f9e48e1803c8973d88b9d070cb712b20d19f3"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P038": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P038.lean",
+      "sha256": "c672cfe5c3a06f0ba671817524eb9efb01731c7ce288343f2c860950c1723ab3",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P038.lean",
+      "git_blob": "dc5ca473297d35586e37222b578dd4de7d309420"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P039": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P039.lean",
+      "sha256": "9c41dd00884105bf935e1cbc653ccf88235e8c84c0817a4052ef461b65e1b7f2",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P039.lean",
+      "git_blob": "0882166004b94287719bead32eda11393cddbd80"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P040": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P040.lean",
+      "sha256": "eca5ab6d7708d03b71b4171343166700632072838dd76f9008f4398e1623243c",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P040.lean",
+      "git_blob": "d488ae949fa9bcab15eed8911131cdc1c0b70c66"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P041": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P041.lean",
+      "sha256": "386eda709c4af5a3bb2cfd0d584ceda07a410b025596cccc4b33dd1f19d1a92c",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P041.lean",
+      "git_blob": "4e1c9dba85b15fe9f28e1f574ff55af9dff4c4de"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P042": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P042.lean",
+      "sha256": "d11ad1e629d4fdae3cab26b7af1a5fd107b0dd8a5caddc029e46d130be8f3bd7",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P042.lean",
+      "git_blob": "13872dbc9c01b90a9f6fd4357bbf0dd1782263a0"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P043": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P043.lean",
+      "sha256": "c3eb2a745a01ac8ca6784709b67ca38e93757b71d447c18ec09a2231ae32ee63",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P043.lean",
+      "git_blob": "b2419728e92eda01eef837cd6613dcf4b3b47344"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P044": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P044.lean",
+      "sha256": "1bc3d8a9c7720729ca3e850b7359519974e51891c794997ae8dda0e2e6d8e33e",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P044.lean",
+      "git_blob": "75a4e85b606617ee577aa2ed9b55dba2b6933ef9"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P045": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P045.lean",
+      "sha256": "8f2d1269c4a7a2ffd976f6fc61c3d4c67175d0586261dbd8058a24e6cad55dc3",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P045.lean",
+      "git_blob": "6a08350cabade942b592b59ab27a07c5812fbf27"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P046": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P046.lean",
+      "sha256": "0da54565248925a320b270cdc37f0a2cdea8911896c3b56490719763a5b93c51",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P046.lean",
+      "git_blob": "b0d4ba545b9c8f2e5a1affdcb1aff34c8e91aaa5"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P047": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P047.lean",
+      "sha256": "3c3bcdb3d3e863d34e5a4c7c7a9250b7baf1689e37053516886ea5d91411596a",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P047.lean",
+      "git_blob": "c8299707c9db5dcf8ab0a2c0cbe528a04af5a07b"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P048": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P048.lean",
+      "sha256": "4b35c5ac751ace29503d1833e3cce61453f45fd0be8282c228917df48041c837",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P048.lean",
+      "git_blob": "3f3dbf958f2e72fe3e7373d55a2b08d83a5ff53b"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P049": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P049.lean",
+      "sha256": "0389d57c8cb71ba4dbb39bae3714949b4b2f597872c302ca2e14a3b3387403ad",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P049.lean",
+      "git_blob": "43ec07f8d0fcafac2d0f89e271313d8fb364928f"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P050": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P050.lean",
+      "sha256": "18c99d8079f3e2fa6b315cc66b1c09c297f95ce3e4b859431e5ba5b027a1babc",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P050.lean",
+      "git_blob": "85e071c9c3919732cf466984b927a991b6ac90bc"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P051": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P051.lean",
+      "sha256": "613ed7e5e08ef3b7143a928d1c64ec789ceec4145eea32ebcd230e0f0d6bf012",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P051.lean",
+      "git_blob": "342988410e4c6d549e0d1dcf02567a6d0eb9f9d9"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P052": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P052.lean",
+      "sha256": "e3909e11f672cdc7391cdc36aaaad30b772208731ea05dbc3f235a7442e0419a",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P052.lean",
+      "git_blob": "1fcba41038c63be838828a7f18391e5aaa30a877"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P053": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P053.lean",
+      "sha256": "4dde6b48c252cd78165391c5bac63e9b9a587af0a13a838467f02f95e7d7b407",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P053.lean",
+      "git_blob": "18c829ab605ba4b8f09f984bc6802f43b8094d70"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P054": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P054.lean",
+      "sha256": "e4824275e3af499adf820d99305d9eb766f1076317c45110838a186f291af89e",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P054.lean",
+      "git_blob": "9646dec17499b244d07685f4e5008bbff1fc579e"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P055": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P055.lean",
+      "sha256": "bdb95f3cda36570862f3c33a844dfc3ff83870aab85af2c2c851161b19ea7d77",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P055.lean",
+      "git_blob": "c95a05b5e2276cf2083c57e2746d38d7caa92fc0"
+    },
+    "Conjectures.Erdos.EpsMrtShortExponential.P056": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsMrtShortExponential/P056.lean",
+      "sha256": "f3cbda5ffcfacbf842e350e00dcb62e693ff14e623d466ad68ff6312ca559315",
+      "git_path": "lean/Conjectures/Erdos/EpsMrtShortExponential/P056.lean",
+      "git_blob": "a674ed81649c92536573d9202fa35a9ae13cfdff"
+    },
+    "Conjectures.Erdos.EpsOai007TruncatedSiteWeight": {
+      "source": "adaptation",
+      "path": "Conjectures/Erdos/EpsOai007TruncatedSiteWeight.lean",
+      "sha256": "2863a81cb9e2643eb53dc3b19c868efab5c94a4fede065ce758761e3e363100a"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace.lean",
+      "sha256": "efac67cf09252417a776a280413af31e121f6bbc361a1eb1c2fd2787e351d8d0",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace.lean",
+      "git_blob": "3e8d250ad3d21973a35390f0ca2f77048fe03f4a"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ArithmeticWords": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/ArithmeticWords.lean",
+      "sha256": "f905592b4a54370d52f33b7133094a36fa366e075828b3d205aa444fdb7773f1",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/ArithmeticWords.lean",
+      "git_blob": "cc001eed3743bffaaaaea11c94fbaf94bd7e705a"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.CenteredWords": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/CenteredWords.lean",
+      "sha256": "d82e9a04e3b55f526f2391a547c33e3fb0a8a634a2d0384011aa261b0fb0c649",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/CenteredWords.lean",
+      "git_blob": "fa35063128e8975d7715c74c39335de30567654d"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.FiniteLaw": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/FiniteLaw.lean",
+      "sha256": "9c9b99a83db57fcfb799c557242b8daa092aeb7b2fd8687e77cb461116a0f6d5",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/FiniteLaw.lean",
+      "git_blob": "c3f9b19b6b476371914ecfa3d79721c0f98b608f"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ForestEncoding": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/ForestEncoding.lean",
+      "sha256": "6d01c1dc5e805670f8dffa1c9185fadc9e60bca493981e8c39186c21b2c9b04e",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/ForestEncoding.lean",
+      "git_blob": "b94dd40925f19531713ddb73bd3ea06ed19094b8"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.Graph": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/Graph.lean",
+      "sha256": "84cd3737a8c07f9e17e504a76db718f1a4a231ec711752c550271ecbef43c94d",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/Graph.lean",
+      "git_blob": "b5a204c2324b143d75fca0d0ff1832107d8c88ec"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.IntervalTransfer": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/IntervalTransfer.lean",
+      "sha256": "acb27c50b0f0f8224e88fd83a512b538f3afba9a8a5003ad5b640bee9e06cf88",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/IntervalTransfer.lean",
+      "git_blob": "ed8b8389259802883837a97677119fd44bed0a12"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ModelTrace": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/ModelTrace.lean",
+      "sha256": "36098908dd39cdab5b4f02e69c80094d7e26f4dc2e976848072f3d5765d7dcc5",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/ModelTrace.lean",
+      "git_blob": "d2b2851f1dc5bc8ad9b4f3324ca885f95b6b851c"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.OriginAverage": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/OriginAverage.lean",
+      "sha256": "9a7f2e23bab975ee237f52af401bfc45b14deef8de6e2250d28887f43a8eb5a4",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/OriginAverage.lean",
+      "git_blob": "d0d30ca1e516a84f910935aa6bd97d30d3469021"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ProductMoments": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/ProductMoments.lean",
+      "sha256": "b665ddb6aedef86cd5062b5bae78508a854e4555950439d4d6d29df6d95125cc",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/ProductMoments.lean",
+      "git_blob": "e4b8042e10df9f1f1301ef3409bcca4c18569026"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.RankBounds": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/RankBounds.lean",
+      "sha256": "3762973f71f147a06f799212cfc03ba56829f58579d61fbc71aac4efe49121cd",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/RankBounds.lean",
+      "git_blob": "507bed1f7f5dcf43d682506848e1b487a3ab4bd8"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.ResidueLaws": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/ResidueLaws.lean",
+      "sha256": "89722334fa00fbe7688203bb2b07da6a4016e8320a7279b5fcf2c1fbeb04d6ae",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/ResidueLaws.lean",
+      "git_blob": "d68096cedd98d7510e256c9b3b797882a9b1c094"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.SingletonElimination": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/SingletonElimination.lean",
+      "sha256": "dfad6eecf47093cb06b0b39fcba170d5c36f04962d5afb4f7d3d2f69645f33fb",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/SingletonElimination.lean",
+      "git_blob": "1d27b8ebebaf23f6d9a3c9043c94c287a5f7d112"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.TraceBound": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/TraceBound.lean",
+      "sha256": "3358808d4c68674de05c7fc28db6252d428d7c18ee0a87a34c2ad476ac0f5ef4",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/TraceBound.lean",
+      "git_blob": "3a3d39fd31721a2cfc16dd8f16f3faa928a9ca8b"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WalkModel": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/WalkModel.lean",
+      "sha256": "50de13bb0e18bcceb6b96cddbabb7197e83139913137e9c1aa542b217475b8c6",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/WalkModel.lean",
+      "git_blob": "56719157a8e3c8122f1c62ecfb8c1a473026b2cb"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WeightedCounts": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/WeightedCounts.lean",
+      "sha256": "7046499ea4c2d411cea7b066428e5248f358bde98e5152aabbc410e4dbfbbdd7",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/WeightedCounts.lean",
+      "git_blob": "23b43e5e4f1eedcf0731e49936f3ef12201d91db"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WitnessCatalogs": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/WitnessCatalogs.lean",
+      "sha256": "958654edb2c769e0c571750511747a2aca46faee4199495e41e3751616d65d58",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/WitnessCatalogs.lean",
+      "git_blob": "e083467bd1f2ef181030327939993649f83b0b06"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WitnessGeometry": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/WitnessGeometry.lean",
+      "sha256": "639a2daa4b4af0013fd1817b26589019b9f9987c5375a4980d4ab2f23d880848",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/WitnessGeometry.lean",
+      "git_blob": "c50a4a8a1473b4c4eeefbad625d46fb2d9e54bcc"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WordComparison": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/WordComparison.lean",
+      "sha256": "f0fdd370d1e314456d6c939650bcd18446abfb185ebd30893f8c2699fdadecab",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/WordComparison.lean",
+      "git_blob": "36022c5326eaa23b7c9fd0aa6acb3e322d04dc7b"
+    },
+    "Conjectures.Erdos.EpsOai007WordwiseTrace.WordExpansion": {
+      "source": "community",
+      "path": "Conjectures/Erdos/EpsOai007WordwiseTrace/WordExpansion.lean",
+      "sha256": "c75cc8efb87daadb78d3076152df80e25846d1d37f88aa470486add6ae22b5b6",
+      "git_path": "lean/Conjectures/Erdos/EpsOai007WordwiseTrace/WordExpansion.lean",
+      "git_blob": "cb5c26f8fa6ff8d88687c52fbca2b92782a25319"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai01": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai01.lean",
+      "sha256": "135e66f67784818593283221923dbdb98c1189c861186d2282b6940931ba2ca6",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai01.lean",
+      "git_blob": "cd55dfd042cb7e1ec870ed5f9bba1236f6e742da"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai02": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai02.lean",
+      "sha256": "dba52803e1d355609e97e10d3c2e874f8c2a5fc8eafe430df7bfd264f51c6dfe",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai02.lean",
+      "git_blob": "1fae86a0f4bcd6ab474b526fcc76a2518c8fdf45"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai03": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai03.lean",
+      "sha256": "da99d65250fa47a6ac976eb3e3410ab6da29d6ca3e19fea8d6146029f67d2e95",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai03.lean",
+      "git_blob": "3b9c7339289de24fa9fd14966a0262cad46ff6f5"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai04": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai04.lean",
+      "sha256": "1330361a26a44a7916354923f1d93c1e0d6aec624a05b4c66a7cfef1326a6852",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai04.lean",
+      "git_blob": "8a176d8625717c6d30b892c2f0f5bbd71073fef8"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai05": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai05.lean",
+      "sha256": "da29ab9ee64481bd30c1a3fd216460859e95543015e002238f731ee45b750f85",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai05.lean",
+      "git_blob": "cb41436c0bcd9406ee6e404a589041de8b177d25"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai06": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai06.lean",
+      "sha256": "35f37802ca5c456e9d92b1c216c14d1d74a28cad9f32f9a62e6feb25f34d5cd1",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai06.lean",
+      "git_blob": "0528a55e07137c8194c38de013635d09c45fc7c4"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai07": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai07.lean",
+      "sha256": "9ec563d409e2afad9dc67f292f106e4650d75981d8b1055e6638b1d31343ff04",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai07.lean",
+      "git_blob": "6b1de659c3f1336860f68ea234743e3cd8ff1063"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai08": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai08.lean",
+      "sha256": "465c41f33f49e1bfeb0678ab7185fff021097cc278120769ca73dba4c78300ee",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai08.lean",
+      "git_blob": "c778aed64c7fdef92dae3867c03435cd504f00b5"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai09": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai09.lean",
+      "sha256": "fc52dfcee7db632fb1c64b658d526f18a8703f938b0672ccfb7cb5a2a971dde9",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai09.lean",
+      "git_blob": "450320ff06346e3bca41943750fe337fa178fb94"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai10": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai10.lean",
+      "sha256": "977aba38cd8c3239647abc2b7a08adb7cbdb1ac077ad69e4115a1580efd6e9ab",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai10.lean",
+      "git_blob": "6541e85a1169f5c028fce71691c3d28fd69f0acb"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai11": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai11.lean",
+      "sha256": "c2b4bce47ec4f6f533ea45368021576c185e2e2c0af938d019d579c7e30de478",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai11.lean",
+      "git_blob": "995028e229a71489e41476a3f72419048653d826"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai12": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai12.lean",
+      "sha256": "0432e39941ac7685538892aea735a90cd0dada8df4eaaaf9912941e463ba63a3",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai12.lean",
+      "git_blob": "f849a57c585c8ad2c7465495e0d3c4276e244a60"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai13": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai13.lean",
+      "sha256": "07bc295fc5aa5bd80176a0f749e0caee70a40a971928d80e87b059ca22ec4c89",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai13.lean",
+      "git_blob": "9300022bdaa2162bf35e408f926e9551560223ca"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai14": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai14.lean",
+      "sha256": "58f2816ba312724df2c4cbed1a77d5fb91eea5c94a8e19ae57f08e4b1bcc2c68",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai14.lean",
+      "git_blob": "7dc9a3f7cf1218ef0abcb276a8045682c9a29073"
+    },
+    "Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge.Oai15": {
+      "source": "community",
+      "path": "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai15.lean",
+      "sha256": "e2fdac910f33a29a1122a5cf36a60e7e404f19a7ec48dccc9eeea6daa07f76cf",
+      "git_path": "lean/Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai15.lean",
+      "git_blob": "d0c072ad61bce1eefa929102730e06d019153140"
+    },
+    "ElliottAudit.Full": {
+      "source": "adaptation",
+      "path": "ElliottAudit/Full.lean",
+      "sha256": "0f7616b15e1d515e345ddd0e73a2d9824895ddde212d7ced2ba98f372d3a6849"
+    },
+    "ElliottAudit.Joint": {
+      "source": "adaptation",
+      "path": "ElliottAudit/Joint.lean",
+      "sha256": "b46587577286e16e73ab518a908c345fb01464fafa310d04049cb45c9e95d984"
+    },
+    "ElliottAudit.ModFiveReduction": {
+      "source": "adaptation",
+      "path": "ElliottAudit/ModFiveReduction.lean",
+      "sha256": "57e46999f7b0568bc3f3930443efa74b5c146e9fcbdf4a3e7b1a43b58e85dccb"
+    },
+    "ElliottAudit.Theta": {
+      "source": "adaptation",
+      "path": "ElliottAudit/Theta.lean",
+      "sha256": "1091b24c64711e9c6bb04b2f935894a56b12c226b396f8c229624169163e2028"
+    },
+    "ElliottAudit.Tradeoff": {
+      "source": "adaptation",
+      "path": "ElliottAudit/Tradeoff.lean",
+      "sha256": "97704993daf65c0addaac9c6705c584e95305c3650ae4520084810cfcd3cfbd3"
+    },
+    "Vendor.GoldbachLean.LeanLab.ChenExplicit.Statements": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/ChenExplicit/Statements.lean",
+      "sha256": "c6adf5b31ca9a5fafec8aff14d43ff87e74c6c8535d47a05aeaa6d706378b2a3",
+      "git_path": "Vendor/GoldbachLean/LeanLab/ChenExplicit/Statements.lean",
+      "git_blob": "984b07dd511388f65512f29801922aea7a3fe888"
+    },
+    "Vendor.GoldbachLean.LeanLab.Common.Goldbach": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/Common/Goldbach.lean",
+      "sha256": "af4025435524db05c1e123e4c4c54c33ce7121cd9da175e69a42ce795347c9f0",
+      "git_path": "Vendor/GoldbachLean/LeanLab/Common/Goldbach.lean",
+      "git_blob": "c5d726e5ff37614c8800b3ee054b56acdb77e208"
+    },
+    "Vendor.GoldbachLean.LeanLab.HeathBrown1985.Statements": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/HeathBrown1985/Statements.lean",
+      "sha256": "1bbfeea7c1661e1912f1ef1f5ad634d4a651b54ac86cc37cebc694e6fe08e1fb",
+      "git_path": "Vendor/GoldbachLean/LeanLab/HeathBrown1985/Statements.lean",
+      "git_blob": "a1c07a982d97d0bbb32d382cefa0a1c9814a158b"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.BV.Characters": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/BV/Characters.lean",
+      "sha256": "7fefe1705e1e9c3c5539da66562965842772770a127932df1db731cefdfcd149",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/BV/Characters.lean",
+      "git_blob": "6bfe2613399f053532fd69a2677c8a2ff0648461"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.BV.Helpers": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/BV/Helpers.lean",
+      "sha256": "8cb32d4036709169f32d23e2d8b0622cda4cd5b2dd2eaa4f8d40c3dfaaf4e186",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/BV/Helpers.lean",
+      "git_blob": "afcf2e8944b504ae606010165ede241ecf0810e3"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.Estermann": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Estermann.lean",
+      "sha256": "2663dcbbeb04fd089e69e5d2b5dd85976aaed287854a7cef803cf258c9bde41d",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Estermann.lean",
+      "git_blob": "b3e86348434ba1ff609cdc3dccfb0b8eb0cb5929"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.Exceptional": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Exceptional.lean",
+      "sha256": "277935bc73b9e7ebeb7e8f8f7d805a2fc77c3f199c089585975c4f9578a0b424",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Exceptional.lean",
+      "git_blob": "5146c3d482bddfa8a52d17ef45f9f655c5f988b9"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.Growth": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Growth.lean",
+      "sha256": "9226539129835949bf27ba15d0a8e1db89e071910fede5d34a41188097cb9414",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Growth.lean",
+      "git_blob": "456ec5d7ff3a2bdc82fd3621c8ddd2022cf5dfc4"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.LogDeriv": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/LogDeriv.lean",
+      "sha256": "5d960595f08448bccd54abb164b97ac44258202bc0bdc6267b6b55798b77c196",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/LogDeriv.lean",
+      "git_blob": "f833eb15d66ab7bca640a010bf6a0c79b4a6d8c6"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.LogDerivStrip": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/LogDerivStrip.lean",
+      "sha256": "d16867472429f08f3d2118c8420710e382e45eb41ba577e1b5af30679afaff84",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/LogDerivStrip.lean",
+      "git_blob": "59ba2249a48196eda6bf318ef0ee5daa090a99e2"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.LogDerivStripZF": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/LogDerivStripZF.lean",
+      "sha256": "d2759887335122af2e6820d5f630776e6b3427de402121499b5c785bdb98cc13",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/LogDerivStripZF.lean",
+      "git_blob": "8ff73173c8bdf1159baafead8e352184229b81c5"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.NearOne": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/NearOne.lean",
+      "sha256": "9e7995a5b04db2bc52446ba3f3e259c3544b8626db9fdf22857f3a256dfbc1aa",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/NearOne.lean",
+      "git_blob": "9986956abaf524cc9116834e9ba1d11d2acd40f0"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.Page": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Page.lean",
+      "sha256": "9cbeb0bc839d8bde50ea183159b34b5c499812c9beac432fbe4327f90f1276bf",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Page.lean",
+      "git_blob": "6f999a03b82386368dd92edd5e3b121e57574140"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.RealZero": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/RealZero.lean",
+      "sha256": "6d51aca7c121421a93ec6882bc6cd8ebe28bff3a01f917d26b9b2ad0ace55feb",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/RealZero.lean",
+      "git_blob": "41f50cfdd3d267fe50aba430da96f82883c4a550"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.Siegel": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Siegel.lean",
+      "sha256": "a476042d9c87ad9aa2aabe9363337d64e8d701d000046ee3dbacedfd7dbdb00b",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/Siegel.lean",
+      "git_blob": "8adb8f31b038e9311dc1c144fab2169b3310dbaa"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.SiegelBounds": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelBounds.lean",
+      "sha256": "1f57e9bd9c9e98b4208980ba6a5e02cf25651379625518d426b275450426673c",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelBounds.lean",
+      "git_blob": "21afc853c4eae229523e6cd8c32ba8c453e27904"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.SiegelG": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelG.lean",
+      "sha256": "73a05a6d63d6a30ebad4bd7ba8142cb98084006c270aeb20969d2b4d8b7ce483",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelG.lean",
+      "git_blob": "e73692cfc3e21c2adc33e09fa85cbedc6f2dfaac"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.SiegelLift": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelLift.lean",
+      "sha256": "18967c80ab1da52b81f9af8f0783e2d81e7828e62dd05298d623b2bb0b956d2a",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelLift.lean",
+      "git_blob": "6616b7007b73effd2b219f35486452a1a6faf954"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.SiegelPair": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelPair.lean",
+      "sha256": "54ff4a22906548c8b9bc7d54c266d1e32c7ff275990782015fb40c50acd7c1c5",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelPair.lean",
+      "git_blob": "d7840d171a395362c19f77d35ef64aecf00aad40"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.SiegelSign": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelSign.lean",
+      "sha256": "24d932c5f25fd09a664f8c9f3a7a6936220b2908fca50a59700b11f012e41a52",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelSign.lean",
+      "git_blob": "70ae3bec2af633c50fb56d41b9a324424bbae78a"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.SiegelSigns": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelSigns.lean",
+      "sha256": "b8be802c960824bac62bdc4c2240ab62e6f39d91c0aa3dcd160c53c2a8ac129c",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelSigns.lean",
+      "git_blob": "eca035a77e6a495dd3cbe5e7a4f545c3b2dd356a"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.SiegelTaylor": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelTaylor.lean",
+      "sha256": "be47b7c4ed154d976bdc78ccc8c6e140e2a651228064928f0354326efc4fc63a",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/SiegelTaylor.lean",
+      "git_blob": "da591c708014c4f7afb5c58e84d70e4d827030e1"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.ThreeFourOne": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/ThreeFourOne.lean",
+      "sha256": "3f2fb01aa517ea1b71a252fb82870910effbcad959f14e065146d1d398ccd156",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/ThreeFourOne.lean",
+      "git_blob": "f63646efe5a3b2721f8fca5c9437d3eb9c2fd978"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.ZeroFree": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/ZeroFree.lean",
+      "sha256": "b3238bd29242765ec0d11471d7ca3b383c38d4a2073b90e62be8731a2d56cb8e",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/ZeroFree.lean",
+      "git_blob": "bb4373a15c2df538d4b928e223cfddca0d85a91b"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.ZeroFreeAll": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/ZeroFreeAll.lean",
+      "sha256": "cb3b859f454d0aae08db030ac3e075fd6a15c09b5c7ebee7c99169c250c2f500",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/ZeroFreeAll.lean",
+      "git_blob": "cb745481ab4d23a4878598c2288938429e21818a"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.DirichletZF.ZeroFreeReal": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/ZeroFreeReal.lean",
+      "sha256": "99e0c212458a08f28ce0b87e395c22c85c805986888359df74f2e424e461e237",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/DirichletZF/ZeroFreeReal.lean",
+      "git_blob": "d742fe149097ffe4e816aa9606e2c042bb0a24c6"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.LargeSieve.Basic": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Basic.lean",
+      "sha256": "ca24b84f7cb3df5d273c69aba52b9cc5b8a272343e79f529f3c00dbb1aa988d0",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Basic.lean",
+      "git_blob": "c949badfb494493cc919c70ecb2e21a22e8fcaa1"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.LargeSieve.Dual": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Dual.lean",
+      "sha256": "dd5032c1444d2ec7fe3db49527b6c43061f63f8e1befb6a96623d06d0b7bee07",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Dual.lean",
+      "git_blob": "e715f1da6d6389446220ffa49f56665e1b8fa272"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.LargeSieve.Farey": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Farey.lean",
+      "sha256": "576797ee827d065ba5e3ab5c27ed8332cebd54804db89572cde12f5b0fdae32e",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Farey.lean",
+      "git_blob": "ae81dc0a0da3c816e02ff05eb7f129b6cf13892b"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.LargeSieve.Multiplicative": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Multiplicative.lean",
+      "sha256": "a11ec3b6987585ba48fe5673abd34dd875465f563dda22c6bde41c211ed88f74",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Multiplicative.lean",
+      "git_blob": "9d83156fbe335d0f37122d05b8d3888003b97716"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.LargeSieve.Parseval": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Parseval.lean",
+      "sha256": "aa428fbe3da2a3fdb438b8badd0423dee29733577424e8fb736e408d42722cd7",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/Parseval.lean",
+      "git_blob": "a3baeb0eafdfafd2f1a85bb27ab838b0c101bde1"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.LargeSieve.PrimeSieve": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/PrimeSieve.lean",
+      "sha256": "65ba5c6caef604cdd2e67dd6d5757f7b701a19cd93b100d3bed7973dcdd17a0b",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/LargeSieve/PrimeSieve.lean",
+      "git_blob": "eefeb6026530d65973be0e643bbd389007e05033"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.PsiChi.Assembly": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/Assembly.lean",
+      "sha256": "9ba6c3527a8c536e70021306942f472379c37f96c1c13423ebd37fa2bc27e8d4",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/Assembly.lean",
+      "git_blob": "87d1751ca26f1ab3d26f2d98b9dc98468feb40a5"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.PsiChi.Contour": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/Contour.lean",
+      "sha256": "ff0a9efda08df78ed3beac18a5a22ba5308a361e8fd7f51d8f0b6dd38506f463",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/Contour.lean",
+      "git_blob": "de3020d5c33af8f8526a04e12b7d12d2cff876dc"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.PsiChi.Final": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/Final.lean",
+      "sha256": "8da67e184c4696ccf3657f34c2a7cca3e22615b693ba843cc96dd0323a059797",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/Final.lean",
+      "git_blob": "fb182141c5f8a32a21ca53a684774fec88219576"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.PsiChi.SiegelWalfisz": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/SiegelWalfisz.lean",
+      "sha256": "427d6830983cf519288373be0f89066511e5f1c45c2c262244907042ccb8db00",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/SiegelWalfisz.lean",
+      "git_blob": "3a14b6533b35f09d3b6632900157b93e77c84019"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.PsiChi.SmoothedDirichlet": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/SmoothedDirichlet.lean",
+      "sha256": "79b9e461afefdd291241ee8bf316e5076881fe41f08ba352aa1a5a6c03c979c7",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/SmoothedDirichlet.lean",
+      "git_blob": "7c938057a85ee8c76597a326b5b689e8ee28d7b2"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.PsiChi.Unsmooth": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/Unsmooth.lean",
+      "sha256": "4d5c8f7ba4f682283cda77527abde021212f3d79975cdc8fa84d36a81cbdb03e",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/Unsmooth.lean",
+      "git_blob": "06f87ab8326feae170fb33584359c54d479a419f"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.PsiChi.ZeroHyp": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/ZeroHyp.lean",
+      "sha256": "ba19b0dddf03bafc38f7f85611eafc1bbbc956ed52df34398326266e5ff17b1d",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/PsiChi/ZeroHyp.lean",
+      "git_blob": "5f58d60aeee620b94fbc0cb0613248081df863d3"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Auxiliary": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Auxiliary.lean",
+      "sha256": "305a57861186c947a97cfc369b40945bc7e6a352ccbc19fa34b420cf4aca7c3a",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Auxiliary.lean",
+      "git_blob": "7f71cbd2a53e3c611d3b5437249911af7f9fc7f1"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Bridge": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Bridge.lean",
+      "sha256": "b52e13b3ffa648ce9460001845c7233bc60954b2dac02f8de308fb49f2ad54b2",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Bridge.lean",
+      "git_blob": "9326e1b97957b778674b96db61054e25c9edc07d"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.EulerMaclaurin": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/EulerMaclaurin.lean",
+      "sha256": "ba67b20376882260425e03b61e618942714ed33ad19a922533836dbbb7448ad0",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/EulerMaclaurin.lean",
+      "git_blob": "0a978042e7e883943d59ae8b9cad027f6a568650"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Fourier": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Fourier.lean",
+      "sha256": "24c68bd653eadd440f870272defa10f1ccb4120410abdfa9c90d71d587663710",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Fourier.lean",
+      "git_blob": "3e23aec0be6abe4e4d4161e3bce10a08ea849ef7"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Mathlib.Algebra.Notation.Support": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean",
+      "sha256": "13bdce478436bb3f35aeb8eb1da9420a9e747ab640f55d5cac48a1de97a8782a",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean",
+      "git_blob": "931dad061c2384230104a5ccef93faccfb13a6f8"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Mathlib.Analysis.SpecialFunctions.Log.Basic": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+      "sha256": "a49b807c805ea6c0911051053b5b9b9c3c56bb773a2bd7d6d5a742a02694bbad",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+      "git_blob": "edbba26a1bed2faa3e31a8f46aa1feb4a76a6c59"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.MediumPNT": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/MediumPNT.lean",
+      "sha256": "b8fd5a091e3191aebbea2bad6beaa783db09ab3a67a0dbeeaaf7e1559a0465af",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/MediumPNT.lean",
+      "git_blob": "6d2f9d1e9e321b1bf648e2b1cfb985b1d2c6cf0c"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.MellinCalculus": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/MellinCalculus.lean",
+      "sha256": "57f57b5293125ff74e5c14a6ea99392f2053fd063dadf1599108b0facc294383",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/MellinCalculus.lean",
+      "git_blob": "313d3da97be86662c8d9b58d2438247d1495fa9a"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Rectangle": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Rectangle.lean",
+      "sha256": "980f1ae611a16f6fc9b5c1f06c748c0585a467ec35af787c225e2feeaf9996fd",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Rectangle.lean",
+      "git_blob": "58e7dca10e890cf1ab70f308df55e4312b7df920"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.ResidueCalcOnRectangles": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/ResidueCalcOnRectangles.lean",
+      "sha256": "18af68a71f1e083cd8efc2d8d922aa2c4e5c0b495e2492e3c6456824e42321e4",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/ResidueCalcOnRectangles.lean",
+      "git_blob": "fb42cff0ffb30f4e30aa2c9fd5a2abe1d3c1a6b6"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.SmoothExistence": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/SmoothExistence.lean",
+      "sha256": "6191ca573fd0da2d190bb192f3443407344810bcb2c1d2f81a1d788f6ba6d991",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/SmoothExistence.lean",
+      "git_blob": "0aa30d9d603fd622e1f4b4985a2f019890a49b4e"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Sobolev": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Sobolev.lean",
+      "sha256": "b54377d4378ec2d4d70497a878578d0632b93439d4f85def1c9a064ec0e804e6",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Sobolev.lean",
+      "git_blob": "6383aa580a6603d3539194fb63ee2f0f8d3b3e26"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.StrongPNT": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/StrongPNT.lean",
+      "sha256": "29f6cad6ce50b971980a6461138a38e2d9136f824b195a4389164675978fff96",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/StrongPNT.lean",
+      "git_blob": "a1e1f9596924ef112983abb3be4d7c54154766ad"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Tactic.AdditiveCombination": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Tactic/AdditiveCombination.lean",
+      "sha256": "f2de952c443053f2fd2184d880a4ab3331ddd4010348388ffe05011a27a9b07d",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Tactic/AdditiveCombination.lean",
+      "git_blob": "6669593a40bcc92e98e5b7b92b11dec13eb8bc40"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.Tactic.LinearCombinationPrime": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Tactic/LinearCombinationPrime.lean",
+      "sha256": "97be47e7235bf64079129748fa9ebfb9e9cb7e740202764233ab941715d6c1f8",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/Tactic/LinearCombinationPrime.lean",
+      "git_blob": "7fcf74c67c8b3682bf9b6ec78614a6f7afb0b3ad"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.ZetaBounds": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/ZetaBounds.lean",
+      "sha256": "ec64ae0c14b0d08b800855f03f8709f00b335620f174b14502ca7f2ac9b67ce1",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/ZetaBounds.lean",
+      "git_blob": "ff7fae6e97326dfbc9849716e91b9474dfe1ad3f"
+    },
+    "Vendor.GoldbachLean.LeanLab.PNTPort.StrongPNT.ZetaConj": {
+      "source": "small-cofactor",
+      "path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/ZetaConj.lean",
+      "sha256": "874a66f63f5416b6a67850b30c12bad0d69f818ae4911e7a8ea6e4331bc016ed",
+      "git_path": "Vendor/GoldbachLean/LeanLab/PNTPort/StrongPNT/ZetaConj.lean",
+      "git_blob": "ab305969a3653dda2cfda11fe175c8f55b749efe"
+    }
+  }
+}

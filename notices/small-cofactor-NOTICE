@@ -1,0 +1,16 @@
+goldbach-small-cofactor-asymptotic-lean
+
+The files under Target2/ and Target2Core/, and proof-notes.md, are released under
+the Apache License, Version 2.0 (see LICENSE). They were written largely by an AI
+system (Claude) under human direction.
+
+The files under Vendor/ are copied from the following projects, each under the
+Apache License, Version 2.0. Each subdirectory carries the upstream LICENSE and an
+ATTRIBUTION.md giving the source commit and any changes made.
+
+- Vendor/GoldbachLean   https://github.com/sthubbar/goldbach-lean
+- Vendor/GoldbachProofs https://github.com/CGandGameEngineLearner/goldbach-proofs
+- Vendor/LeanPool       https://github.com/LeanPool/lean-pool
+                        (upstream: https://github.com/charliedorsey/weil-bounds-toolkit)
+- Vendor/PNT, Vendor/PNTZeta
+                        https://github.com/AlexKontorovich/PrimeNumberTheoremAnd
