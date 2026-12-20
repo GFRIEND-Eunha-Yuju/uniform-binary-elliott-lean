@@ -1,4 +1,8 @@
-# The Uniform Quantitative Binary Elliott Theorem
+# Elliott’s Conjecture (1992)
+
+**Question.** Take two multiplicative functions $f$ and $g$ bounded by 1 and a fixed positive shift $h$. When does the average of $f(n)g(n+h)$ tend to zero? For example, if $f(n)=n^{it}$ and $g(n)=n^{-it}$ for a fixed real $t$, the products tend to 1 instead.
+
+**This work.** The paper and Lean proof treat the **two-point** case in arithmetic progressions. They bound the ordinary, unweighted sum in terms of how far $f$ is from functions of the form $\chi(n)n^{it}$, where $\chi$ is a Dirichlet character. This uses the [corrected formulation](https://arxiv.org/abs/1503.05121v3) of Elliott’s 1992 problem.
 
 <p align="center">
   <strong>Taoyu Zhu</strong><sup>1,2</sup> &emsp; <strong>Zhengwang Luo</strong><sup>3</sup>
@@ -20,7 +24,9 @@
   Zhengwang Luo &ensp; <a href="mailto:luozhengwang@stu.scu.edu.cn">luozhengwang@stu.scu.edu.cn</a>
 </p>
 
-[English paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Rebuild and kernel-check records](evidence/replication/)
+[The Uniform Quantitative Binary Elliott Theorem (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Rebuild and kernel-check records](evidence/replication/)
+
+## The two-point estimate
 
 `ElliottAudit.binary_elliott_full` proves an ordinary, unweighted two-point estimate in arithmetic progressions. One choice of three absolute constants works for all scales, functions and residues. The theorem gives an unnormalized estimate for every positive modulus, a density-normalized estimate for growing moduli, and an all-scales estimate for each fixed shift and modulus.
 
